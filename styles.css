@@ -110,3 +110,26 @@ body:after{content:"";position:fixed;inset:0;opacity:.035;pointer-events:none;z-
 .entity.stairs{z-index:2;opacity:.58}
 .entity.player{z-index:5;opacity:1}
 .battle-log-line.companion{color:#b8d8c9;background:linear-gradient(90deg,#2b76532b,transparent)}.battle-log-line.companion b{color:#79d6aa}
+
+/* v2.2 难度选择与剧情补强 */
+.modal-card:has(.difficulty-select){width:min(880px,94vw)}
+.difficulty-select{text-align:center}.difficulty-select>small{color:#a57dba;letter-spacing:4px}.difficulty-select h2{margin:6px 0}.difficulty-select>p{max-width:560px;margin:0 auto 18px;color:#a99f8f;font-size:12px;line-height:1.8}
+.difficulty-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left}
+.difficulty-card{--diff:#6fb49a;position:relative;text-align:left;display:flex;flex-direction:column;gap:4px;padding:18px 16px 14px;border:1px solid color-mix(in srgb,var(--diff) 55%,#000);background:linear-gradient(160deg,color-mix(in srgb,var(--diff) 16%,#0c1018),#0a0d14);cursor:pointer;transition:.18s;box-shadow:inset 0 0 0 2px #080b11}
+.difficulty-card.normal{--diff:#e0b25a}.difficulty-card.hard{--diff:#d85a4a}
+.difficulty-card:hover,.difficulty-card:focus-visible{transform:translateY(-3px);border-color:var(--diff);box-shadow:inset 0 0 0 2px #080b11,0 10px 28px #000a,0 0 18px color-mix(in srgb,var(--diff) 35%,transparent);outline:none}
+.difficulty-seal{position:absolute;right:12px;top:12px;width:38px;height:38px;display:grid;place-items:center;border:2px solid var(--diff);color:var(--diff);font:24px "STKaiti","KaiTi",serif;transform:rotate(-5deg);opacity:.9}
+.difficulty-card b{font:26px "STKaiti","KaiTi",serif;font-weight:400;letter-spacing:6px;color:var(--diff)}
+.difficulty-card em{font-style:normal;font-size:11px;letter-spacing:3px;color:#b8ab93}
+.difficulty-card p{margin:8px 0 6px;font-size:12px;line-height:1.7;color:#ddd3c2;min-height:3.4em}
+.difficulty-card ul{margin:0;padding:8px 0 0 16px;border-top:1px dashed #ffffff1c;font-size:11px;line-height:1.85;color:#a79f92}
+.difficulty-card li::marker{color:var(--diff)}
+.difficulty-tag{display:inline-block;margin-top:4px;padding:1px 8px;border:1px solid #8d724855;font-size:10px;letter-spacing:2px;color:#d9b66d;background:#0a0d14}
+.intro-line{display:block;margin-top:8px;font-style:normal;color:#e8c77f}
+.scene-hint{display:inline-block;margin-top:4px;font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:12px;line-height:1.7;letter-spacing:1px;color:#9fc7b8}
+.modal .scene-hint{color:#9fc7b8}
+.battle-warning small{display:block;margin-top:8px;font-size:11px;line-height:1.7;color:#a9c3b8}
+.skill-note{display:block;margin-top:6px;font-size:11px;color:#8f8878}
+.pixel-btn:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.6);transform:none}
+@media(max-width:700px){.difficulty-grid{grid-template-columns:1fr}.difficulty-card p{min-height:0}.difficulty-tag{font-size:9px;padding:0 5px}}
+.story-scene .story-fallen{display:block;width:104px;height:104px;margin:-8px auto 2px;filter:grayscale(.75) brightness(.72) drop-shadow(0 6px 4px #000);opacity:.9}

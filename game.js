@@ -17,46 +17,46 @@
   ];
 
   const enemyBook = [
-    {id:'wolf',sprite:'wolf',name:'苍狼妖',icon:'狼',hp:45,atk:18,def:4,coin:3,color:'#7e8a93'},
-    {id:'tiger',sprite:'tiger',name:'虎先锋',icon:'虎',hp:90,atk:28,def:8,coin:6,color:'#d08a35'},
-    {id:'bear',sprite:'bear',name:'熊罴怪',icon:'熊',hp:160,atk:42,def:14,coin:10,color:'#80634c'},
-    {id:'snake',sprite:'snake',name:'白花蛇精',icon:'蛇',hp:240,atk:57,def:20,coin:14,color:'#79a96e'},
-    {id:'wind',sprite:'wind',name:'黄风妖将',icon:'风',hp:360,atk:78,def:29,coin:18,color:'#c49a45'},
-    {id:'water',sprite:'water',name:'流沙水怪',icon:'水',hp:520,atk:104,def:42,coin:23,color:'#438ca2'},
-    {id:'fire',sprite:'fire',name:'火云妖童',icon:'火',hp:740,atk:138,def:57,coin:29,color:'#d25838'},
-    {id:'scorpion',sprite:'scorpion',name:'琵琶蝎精',icon:'蝎',hp:1050,atk:180,def:75,coin:36,color:'#9e4c82'},
-    {id:'lion',sprite:'lion',name:'狮驼妖王',icon:'狮',hp:1450,atk:230,def:98,coin:45,color:'#bd7e42'},
-    {id:'spider',sprite:'spider',name:'盘丝蛛精',icon:'蛛',hp:1950,atk:292,def:125,coin:56,color:'#965b9f'},
-    {id:'dragon',sprite:'dragon',name:'八部天龙',icon:'龙',hp:2600,atk:368,def:158,coin:70,color:'#6ab7b2'}
+    {id:'wolf',sprite:'wolf',name:'苍狼妖',icon:'狼',hp:42,atk:23,def:15,coin:3,color:'#7e8a93'},
+    {id:'tiger',sprite:'tiger',name:'虎先锋',icon:'虎',hp:160,atk:81,def:56,coin:6,color:'#d08a35'},
+    {id:'bear',sprite:'bear',name:'熊罴怪',icon:'熊',hp:530,atk:220,def:205,coin:10,color:'#80634c'},
+    {id:'snake',sprite:'snake',name:'白花蛇精',icon:'蛇',hp:910,atk:355,def:345,coin:14,color:'#79a96e'},
+    {id:'wind',sprite:'wind',name:'黄风妖将',icon:'风',hp:1260,atk:550,def:505,coin:18,color:'#c49a45'},
+    {id:'water',sprite:'water',name:'流沙水怪',icon:'水',hp:2020,atk:805,def:870,coin:23,color:'#438ca2'},
+    {id:'fire',sprite:'fire',name:'火云妖童',icon:'火',hp:2410,atk:950,def:1020,coin:29,color:'#d25838'},
+    {id:'scorpion',sprite:'scorpion',name:'琵琶蝎精',icon:'蝎',hp:3050,atk:1140,def:1220,coin:36,color:'#9e4c82'},
+    {id:'lion',sprite:'lion',name:'狮驼妖王',icon:'狮',hp:3580,atk:1300,def:1370,coin:45,color:'#bd7e42'},
+    {id:'spider',sprite:'spider',name:'盘丝蛛精',icon:'蛛',hp:4890,atk:1570,def:1800,coin:56,color:'#965b9f'},
+    {id:'dragon',sprite:'dragon',name:'八部天龙',icon:'龙',hp:5870,atk:2030,def:2070,coin:70,color:'#6ab7b2'}
   ];
 
   const bosses = [
-    {sprite:'yin',name:'寅将军',icon:'寅',hp:380,atk:55,def:18,coin:35,color:'#d58a32',
+    {sprite:'yin',name:'寅将军',icon:'寅',hp:505,atk:130,def:71,coin:35,color:'#d58a32',
       intro:'山君设宴，客便是肉。猴头，你也来添一道菜？',
       defeat:'青烟散尽，俺老孙才晓得——这第一难怕的不是死，是再也回不去花果山。'},
-    {sprite:'blackbear',name:'黑熊精',icon:'黑',hp:900,atk:105,def:40,coin:60,color:'#6f6251',
+    {sprite:'blackbear',name:'黑熊精',icon:'黑',hp:2210,atk:445,def:360,coin:60,color:'#6f6251',
       intro:'这袈裟佛光万丈，凭什么是那和尚的，凭什么不是俺的？',
       defeat:'贪一件宝，便丢一座山。原来这黑风山，困的是俺自家的贪心。'},
-    {sprite:'yellowking',name:'黄风大圣',icon:'黄',hp:1700,atk:175,def:70,coin:85,color:'#c7a13d',
+    {sprite:'yellowking',name:'黄风大圣',icon:'黄',hp:3280,atk:1050,def:590,coin:85,color:'#c7a13d',
       intro:'一口三昧神风，吹灭你心头那盏灯，看你还认不认得路！',
       defeat:'风停了，俺却越看越糊涂——这塔里要救的，当真是师父么？'},
-    {sprite:'shaseng',name:'沙悟净',icon:'沙',hp:2500,atk:245,def:102,coin:100,color:'#4e849c',flag:'shaRedeemed',
+    {sprite:'shaseng',name:'沙悟净',icon:'沙',hp:4640,atk:1780,def:1000,coin:100,color:'#4e849c',flag:'shaRedeemed',
       intro:'九颗骷髅挂在颈上，都是俺吞过的取经人。大师兄，你敢说自己没造过杀业？',
       defeat:'流沙翻涌，真沙僧接过宝杖：「那不是我，那是俺不愿想起的旧我。多谢大师兄，替俺了断了它。」'},
-    {sprite:'redboy',name:'红孩儿',icon:'红',hp:3700,atk:340,def:145,coin:130,color:'#e14934',
+    {sprite:'redboy',name:'红孩儿',icon:'红',hp:5940,atk:2860,def:1330,coin:130,color:'#e14934',
       intro:'还记得三昧真火烧得你睁不开眼么？这把火，专烧不肯认输的猴子！',
       defeat:'火灭了，俺攥着这股烧不尽的旧恨，忽然不知该烧向谁。',
       revelation:'大圣，息怒。这座塔里，从没有妖怪掳走唐僧——唐僧从未被掳。是你压在五行山下那五百年里咽不下的一口气，化成了这座塔。你打过的每一难，都是你自己。'},
-    {sprite:'scorpionqueen',name:'蝎子精',icon:'蝎',hp:5200,atk:455,def:195,coin:160,color:'#a0447e',
+    {sprite:'scorpionqueen',name:'蝎子精',icon:'蝎',hp:7330,atk:4230,def:1640,coin:160,color:'#a0447e',
       intro:'留下吧。不必取经，不必成佛，在这西梁国，做一回不是齐天大圣的人。',
       defeat:'倒马毒桩崩碎。最难斩的，从来不是恨，是舍不得。'},
-    {sprite:'peng',name:'金翅大鹏',icon:'鹏',hp:7200,atk:590,def:258,coin:210,color:'#bd8b3e',
+    {sprite:'peng',name:'金翅大鹏',icon:'鹏',hp:8370,atk:6070,def:1870,coin:210,color:'#bd8b3e',
       intro:'俺是佛祖的舅父，三界想吃谁便吃谁。你那点取经的念想，在俺眼里不过一口饭。',
       defeat:'翅再快也飞不出这方塔。原来连绝望，都是俺自个儿生出来的。'},
-    {sprite:'hundredeye',name:'百眼魔君',icon:'眼',hp:9800,atk:760,def:340,coin:270,color:'#8860a2',
+    {sprite:'hundredeye',name:'百眼魔君',icon:'眼',hp:11950,atk:9050,def:2670,coin:270,color:'#8860a2',
       intro:'千只眼看尽你七情六欲——喜怒哀惧爱恶欲，哪一根丝，是你舍得剪的？',
       defeat:'金光散尽。看清了，也就不怕了。'},
-    {sprite:'buddha',name:'如来佛祖',icon:'佛',hp:16000,atk:820,def:520,coin:999,color:'#e5b94f',final:true,
+    {sprite:'buddha',name:'如来佛祖',icon:'佛',hp:18200,atk:11550,def:3360,coin:999,color:'#e5b94f',final:true,
       intro:'悟空，你举着这条棒子打上灵山，是要救人，还是要弑佛？',
       defeat:'法相崩散的刹那，那张脸缓缓回头——竟与你自己，有七八分像。'}
   ];
@@ -85,13 +85,13 @@
   ];
 
   const eliteBosses = {
-    4:{sprite:'bear',name:'混世魔王',icon:'魔',hp:2400,atk:170,def:80,coin:180,color:'#b66c42',boss:true,elite:true,reward:{atk:18,def:12,hp:800,red:1},
+    4:{sprite:'bear',name:'混世魔王',icon:'魔',hp:1670,atk:350,def:245,coin:180,color:'#b66c42',boss:true,elite:true,reward:{atk:18,def:12,hp:800,red:1},
       intro:'花果山的猴子，离了金箍棒，你还是不是齐天大圣？',
       defeat:'混世玄甲归你。记住——逞强与逞勇之间，差着一整座山。（拾得一片心魔残片）'},
-    11:{sprite:'yin',name:'巨灵神将',icon:'巨',hp:5200,atk:330,def:170,coin:320,color:'#c49a45',boss:true,elite:true,reward:{atk:32,def:24,hp:1600,red:1},
+    11:{sprite:'yin',name:'巨灵神将',icon:'巨',hp:3080,atk:820,def:525,coin:320,color:'#c49a45',boss:true,elite:true,reward:{atk:32,def:24,hp:1600,red:1},
       intro:'当年天庭拿你，俺是头一个被你打跑的。这一回，俺要讨回那点颜面。',
       defeat:'神锋认主。旧日的敌人，也能照出今日的你。（拾得一片心魔残片）'},
-    17:{sprite:'dragon',name:'九头妖王',icon:'九',hp:9800,atk:560,def:290,coin:520,color:'#58a49d',boss:true,elite:true,reward:{atk:55,def:42,hp:2600,red:2},
+    17:{sprite:'dragon',name:'九头妖王',icon:'九',hp:4190,atk:1640,def:800,coin:520,color:'#58a49d',boss:true,elite:true,reward:{atk:55,def:42,hp:2600,red:2},
       intro:'九颗头颅九张嘴，专说你不敢听的那些话。',
       defeat:'九首垂地。你既听见了，便不必再怕了。（拾得一片心魔残片）'}
   };
@@ -114,19 +114,45 @@
     'twogas-vase':{name:'阴阳二气瓶',art:'twogas-vase',skill:'阴阳收摄',detail:'所有攻击额外造成 12% 伤害。'},
     'golden-eye':{name:'金光宝眼',art:'golden-eye',skill:'洞虚金光',detail:'额外无视妖怪 12% 防御。'},
     'lotus-scripture':{name:'莲台真经',art:'lotus-scripture',skill:'莲台不灭',detail:'额外减免 12% 所受伤害。'},
-    'tight-fillet':{name:'紧箍咒',art:'tight-fillet',atk:28,skill:'紧箍催战',detail:'攻击永久 +28；每场战斗有 22% 概率反噬，损失 8% 最大气血。照妖镜无法预知反噬。'}
+    'tight-fillet':{name:'紧箍咒',art:'tight-fillet',atk:28,skill:'紧箍催战',detail:'攻击永久 +28；受伤的战斗有 22% 概率反噬，额外承受本战伤害的 50%。照妖镜无法预知反噬；简单与中等难度下反噬不会致命。'}
   };
 
   const skillBook = {
     'somersault-cloud':{name:'筋斗云',art:'somersault-cloud',teacher:'菩提祖师',detail:'腾云返回本次西行已经到达过的任意关卡，不会开启尚未走到的难关。',active:true},
     'fiery-eyes':{name:'火眼金睛',art:'fiery-eyes',teacher:'八卦炉余火',detail:'照见地图暗格，并在战斗中额外无视妖怪 6% 防御。'},
-    'rescue-hair':{name:'三根救命毫毛',art:'rescue-hair',teacher:'观音菩萨',detail:'本次西行共三根。战败时自动消耗一根，恢复 35% 最大气血并脱离战斗。'}
+    'rescue-hair':{name:'三根救命毫毛',art:'rescue-hair',teacher:'观音菩萨',detail:'本次西行共三根。战败时自动消耗一根，恢复 35% 最大气血并脱离战斗；气血低于 35% 时也可主动拔毛疗伤。'}
+  };
+
+  const difficultyBook = {
+    // 三档难度只改变妖怪强度、仙果药力与失败代价；地图、剧情与奖励路线完全一致，保证每档都能完整通关。
+    easy:{id:'easy',name:'简单',title:'观音护持',seal:'易',enemy:{hp:.85,def:.95,dmg:.6},potion:1.4,entryHeal:.12,lethalGuard:true,backlashLethal:false,death:'floor',sixEarLoss:.35,introLine:'观音菩萨在云端垂目：“去吧，我替你看着。”',
+      summary:'妖怪较弱，仙果药力更足；每登新一难恢复少量气血。',
+      rules:['妖怪伤害 ×0.6，气血 ×0.85','蟠桃药力 ×1.4，初登每难回复 12% 气血','未得照妖镜时，观音也会拦下必败之战','战败只退回本难入口，不会从头再来']},
+    normal:{id:'normal',name:'中等',title:'取经正道',seal:'中',enemy:{hp:1,def:1,dmg:1},potion:1,entryHeal:0,lethalGuard:false,backlashLethal:false,death:'floor',sixEarLoss:.5,introLine:'金箍棒在手，前路如何，全凭你自己拿捏。',
+      summary:'标准数值，需要规划钥匙与气血，适当回头清怪。',
+      rules:['妖怪伤害、气血均为标准值','取得照妖镜前需自行判断强弱','紧箍反噬不会直接致命','战败退回本难入口，保留此前所得']},
+    hard:{id:'hard',name:'困难',title:'心魔炽盛',seal:'难',enemy:{hp:1.12,def:1.03,dmg:1.45},potion:.85,entryHeal:0,lethalGuard:false,backlashLethal:true,death:'chapter',sixEarLoss:.6,introLine:'塔中心魔炽盛——这一回，没人替你算好退路。',
+      summary:'妖怪更强、仙果更少，每把钥匙与每口气血都要精打细算。',
+      rules:['妖怪伤害 ×1.45，气血 ×1.12，防御 ×1.03','蟠桃药力 ×0.85','紧箍反噬可能致命','战败退回本难域第一难入口']}
   };
 
   const $ = s => document.querySelector(s);
   const npcArt = id => `assets/npcs/${id}.png`;
   const itemArt = id => `assets/items/${id}.png`;
   const itemAsset = e => ({yellow:'key-yellow',blue:'key-blue',red:'key-red',potion:'peach'}[e.item]||e.art);
+  // 九域入场过场：串起上一域的余波与下一域的心魔母题（十牛图驯心猿）。revealed 版本在太白点破真相后使用。
+  const chapterStories = [
+    {stage:'寻牛',npc:'taibai',title:'五百年后，再踏西行',body:'筋骨五百年没这么松快过。双叉岭的松风里带着腥气，这是塔的第一层——也是你当年初离五行山、跟着师父走出的第一步。'},
+    {stage:'见迹',npc:'taibai',title:'禅院钟声，佛衣生尘',body:'双叉岭的虎啸渐远。黑风山禅院的钟声还未歇，有熊精夺了一件佛光万丈的袈裟。太白传音：“大圣，塔中还藏着三尊远古劫主，眼下打不过就绕开，日后再回头——它们身上，似有与你同源的东西。”'},
+    {stage:'见牛',npc:'taibai',title:'黄沙蔽日，心灯将熄',body:'袈裟既还，贪念却没那么容易放下。黄风岭的沙一阵紧似一阵，吹得人连来路都看不清。你第一次觉得：这塔里的妖，好像都认得你。'},
+    {stage:'得牛',npc:'shaseng',title:'弱水三千，旧债难渡',body:'风停之后，是一条连鹅毛都浮不起的流沙河。河底有九颗骷髅在低唱——那是沙师弟最不愿提起的过去，也照见了你花果山的杀业。'},
+    {stage:'牧牛',npc:'bailong',title:'号山火起，怒从心生',body:'流沙河的水汽还没干，号山便烧起来了。三昧真火专烧不肯认输的人，你握着金箍棒的手，比任何时候都紧。'},
+    {stage:'骑牛归家',npc:'taibai',title:'西梁春暖，最难是留',body:'火灭了，恨却还温着。西梁女国的风是软的，花是香的，这里没有人要你成佛，只要你留下。',revealed:'既已知晓这塔是你自己，女儿国的温柔便更难拒绝——原来你心里，也有一处想留下的地方。'},
+    {stage:'忘牛存人',art:'lion-camel-despair.png',title:'尸山遮断西行路',body:'狮驼国中不见炊烟，只见白骨堆成城墙。这里的妖魔并不只是拦路——它们要你相信，取经人走到这里，十个便会死十个。悟空第一次握紧金箍棒，却没有立刻说出那句“怕什么”。'},
+    {stage:'人牛俱忘',npc:'guanyin',title:'千丝万缕，七情成网',body:'走出尸山，眼前却是一张看不见边的蛛网。喜怒哀惧爱恶欲，每一根丝都牵着你一段旧事。观音在云端轻声道：“看清它，便不必斩断它。”'},
+    {stage:'返本还源',npc:'tangseng',title:'灵山在望，心经自明',body:'佛光第一次照进塔里。凌云渡上的无底船没有缆绳，渡与不渡，全凭本心。你隐约听见师父在念心经——声音近得，就像从未离开。'}
+  ];
+
   const sixEarBoss = {
     sprite:'sixear',name:'六耳猕猴',icon:'耳',hp:13800,atk:875,def:455,coin:888,color:'#6c426f',boss:true,hiddenBoss:true,
     intro:'你打不过我，因为我就是你不肯承认的那一半。你有的记忆、神通和不甘，我一样不少。',
@@ -143,14 +169,14 @@
   let keyNoticeTimer;
   let effectTimer;
 
-  function freshState(){
-    return {floor:1,pos:{x:1,y:9},hp:1000,maxHp:1000,atk:24,def:10,coin:0,level:1,exp:0,
-      keys:{yellow:0,blue:0,red:0},removed:{},companions:[],artifacts:{},skills:{},visitedFloors:[1],hasMirror:false,steps:0,flags:{shards:0,revealed:false,shaRedeemed:false,lionCamelSeen:false,sixEarDefeated:false},startedAt:Date.now(),log:[],won:false};
+  function freshState(difficulty='normal'){
+    return {floor:1,pos:{x:1,y:9},hp:1000,maxHp:1000,atk:24,def:10,coin:0,level:1,exp:0,difficulty:difficultyBook[difficulty]?difficulty:'normal',shopBuys:0,deaths:0,
+      keys:{yellow:0,blue:0,red:0},removed:{},companions:[],artifacts:{},skills:{},visitedFloors:[1],hasMirror:false,steps:0,flags:{shards:0,revealed:false,shaRedeemed:false,lionCamelSeen:false,sixEarDefeated:false,chaptersSeen:[],shardHintSeen:false},startedAt:Date.now(),log:[],won:false};
   }
 
   function freshDebugState(floor=1){
     const next=freshState();return{...next,floor,pos:{x:1,y:9},hp:99999,maxHp:99999,atk:9999,def:9999,coin:9999,level:81,
-      keys:{yellow:99,blue:99,red:99},skills:{'somersault-cloud':{id:'somersault-cloud'},'fiery-eyes':{id:'fiery-eyes'},'rescue-hair':{id:'rescue-hair',charges:3}},visitedFloors:Array.from({length:TOTAL_FLOORS},(_,i)=>i+1),hasMirror:true,debug:true,flags:{shards:3,revealed:true,shaRedeemed:true,lionCamelSeen:false,sixEarDefeated:false},log:[{title:'调试模式',text:`已传送至第 ${floor} 难；调试进度不会覆盖正式存档。`,type:'good'}]};
+      keys:{yellow:99,blue:99,red:99},skills:{'somersault-cloud':{id:'somersault-cloud'},'fiery-eyes':{id:'fiery-eyes'},'rescue-hair':{id:'rescue-hair',charges:3}},visitedFloors:Array.from({length:TOTAL_FLOORS},(_,i)=>i+1),hasMirror:true,debug:true,flags:{shards:3,revealed:true,shaRedeemed:true,lionCamelSeen:false,sixEarDefeated:false,chaptersSeen:chapters.map((_,i)=>i).filter(i=>i*9+1<=floor),shardHintSeen:true,summitSeen:floor===TOTAL_FLOORS},log:[{title:'调试模式',text:`已传送至第 ${floor} 难；调试进度不会覆盖正式存档。`,type:'good'}]};
   }
 
   const expToNext=level=>20+level*8;
@@ -237,7 +263,7 @@
       const routeSet=new Set(originalRoute.map(([x,y])=>pointKey(x,y)));
       const mirrorBranches=shuffle(floorCells().filter(([x,y])=>!routeSet.has(pointKey(x,y))&&!occupied.has(pointKey(x,y))&&floorNeighbors(x,y).length===1));
       const mirrorSpot=mirrorBranches.find(([x,y])=>floorNeighbors(x,y).some(([nx,ny])=>!occupied.has(pointKey(nx,ny))));
-      if(mirrorSpot){const guardSpot=floorNeighbors(...mirrorSpot).find(([x,y])=>!occupied.has(pointKey(x,y))),seal=`${floor}:${guardSpot[0]}:${guardSpot[1]}`;addFixed(...guardSpot,'enemy',{sprite:'bear',name:'镇镜熊罴',hp:380,atk:48,def:20,coin:55,color:'#80634c',mirrorGuardian:true});addFixed(...mirrorSpot,'item',{item:'mirror',art:'demon-mirror',name:'照妖镜',sealedBy:seal})}
+      if(mirrorSpot){const guardSpot=floorNeighbors(...mirrorSpot).find(([x,y])=>!occupied.has(pointKey(x,y))),seal=`${floor}:${guardSpot[0]}:${guardSpot[1]}`;addFixed(...guardSpot,'enemy',{sprite:'bear',name:'镇镜熊罴',hp:320,atk:60,def:18,coin:55,color:'#80634c',mirrorGuardian:true});addFixed(...mirrorSpot,'item',{item:'mirror',art:'demon-mirror',name:'照妖镜',sealedBy:seal})}
     }
     const routePool=originalRoute.slice(2,-2).filter(([x,y])=>!occupied.has(pointKey(x,y))),monsterCount=7+floor%4+Math.floor(floor/27);
     place('enemy',()=>({...enemyBook[Math.max(0,tier-(r()<.28?1:0))]}),Math.min(4,monsterCount),routePool);
@@ -255,6 +281,7 @@
     if(floor%5===2)place('secret',{name:'可疑石板',secret:floor%3},1);
     if(floor%7===0)place('adventure',{name:'未知奇遇',adventure:Math.floor(floor/7)%adventures.length},1);
     if(vaultPlan){const kind=doorColors[(floor/3-1)%3];place('item',{item:kind,name:`${doorName(kind)}钥匙`,vaultKey:true},1);addFixed(...vaultPlan.door,'door',{door:kind,vault:true});addFixed(...vaultPlan.guard,'enemy',{...enemyBook[Math.min(enemyBook.length-1,tier)],vaultGuard:true});addFixed(...vaultPlan.reward,'item',floor%2?{item:'gemAtk',art:attackRelic,name:`秘藏·${attackRelic==='nine-tooth-rake'?'九齿钉耙':'三尖两刃刀'}`}:{item:'gemDef',art:defenseRelic,name:`秘藏·${defenseRelic==='kasaya'?'锦斓袈裟':'白龙鳞盾'}`})}
+    entities.forEach((e,i)=>{if(e.type==='enemy')entities[i]=applyDifficulty(e)});
     return {grid,entities,hasVault:!!vaultPlan,routeLength:originalRoute.length,mainRoute:originalRoute,loops};
   }
 
@@ -316,7 +343,7 @@
     $('#floorNumber').textContent=state.floor;$('#floorName').textContent=trial;$('#chapterName').textContent=chapter.name;
     $('#chapterKicker').textContent=`第 ${Math.floor((state.floor-1)/9)+1} 难域 · ${chapter.floors} 难`;
     $('#hpStat').textContent=Math.floor(state.hp);$('#atkStat').textContent=state.atk;$('#defStat').textContent=state.def;$('#coinStat').textContent=state.coin;
-    $('#heroLevel').textContent=state.level;$('#yellowKey').textContent=state.keys.yellow;$('#blueKey').textContent=state.keys.blue;$('#redKey').textContent=state.keys.red;
+    $('#heroLevel').textContent=state.level;$('#difficultyTag').textContent=state.debug?'DEBUG':`${getDifficulty().name} · ${getDifficulty().title}`;$('#yellowKey').textContent=state.keys.yellow;$('#blueKey').textContent=state.keys.blue;$('#redKey').textContent=state.keys.red;
     renderArtifacts();renderSkills();
     const neededExp=expToNext(state.level);$('#expText').textContent=`${state.exp||0} / ${neededExp}`;$('#expBar').style.width=`${Math.min(100,(state.exp||0)/neededExp*100)}%`;
     $('#floorProgressText').textContent=`${state.floor} / ${TOTAL_FLOORS}`;$('#floorProgressBar').style.width=`${state.floor/TOTAL_FLOORS*100}%`;
@@ -375,6 +402,7 @@
 
   function openDoor(e){
     if(state.keys[e.door]<=0){toast(`门锁纹丝不动：缺少${doorName(e.door)}钥匙`);sound('bump');return false}
+    if(e.vault&&state.keys[e.door]<=reservedKeys(e.door)){toast(`这把${doorName(e.door)}钥匙要留给主路封门，先找到藏宝钥匙再来`);sound('bump');return false}
     state.keys[e.door]--;busy=true;$(`#${e.door}Key`).textContent=state.keys[e.door];
     const door=ui.board.querySelector(`.tile[data-x="${e.x}"][data-y="${e.y}"] .door`);
     door?.classList.add('opening');toast(`${doorName(e.door)}门正在开启`);sound('door');
@@ -383,6 +411,12 @@
       addLog('启门',`消耗一把${doorName(e.door)}钥匙，藏宝室已经开启。`,'good');busy=false;render();
     },520);
     return false;
+  }
+
+  // 藏宝门与主路封门可能同色：若本层主门的钥匙已被拾起、门却未开，就为它预留一把，避免误开藏宝门导致卡关。
+  function reservedKeys(color){
+    const data=generateFloor(state.floor),pendingGate=data.entities.some(e=>e.type==='door'&&e.mainGate&&e.door===color),keyStillOnMap=data.entities.some(e=>e.type==='item'&&e.gateKey&&e.item===color);
+    return pendingGate&&!keyStillOnMap?1:0;
   }
 
   function startFloorTransition(direction){
@@ -394,7 +428,8 @@
     setTimeout(()=>{
       state.floor=target;state.pos=direction==='up'?{x:1,y:9}:{x:9,y:1};
       const progress=firstVisit?gainExperience(3+Math.ceil(state.floor/3)):{levels:0};
-      addLog(direction==='up'?'登塔':'回返',direction==='up'?`踏入第 ${state.floor} 难。`:`返回第 ${state.floor} 难。`,'good');render();
+      const heal=firstVisit?Math.min(state.floor===TOTAL_FLOORS?state.maxHp:floorEntryHeal(),Math.max(0,state.maxHp-Math.floor(state.hp))):0;if(heal)state.hp+=heal;
+      addLog(direction==='up'?'登塔':'回返',direction==='up'?`踏入第 ${state.floor} 难。${heal?`${state.floor===TOTAL_FLOORS?'灵山佛光':'观音杨柳露'}恢复 ${heal} 气血。`:''}`:`返回第 ${state.floor} 难。`,'good');markCheckpoint(firstVisit);render();
       setTimeout(()=>{transition.className='floor-transition hidden';busy=false;if(progress.levels)showGainEffect('level','修为提升',`等级提升至 LV ${state.level}`);maybeShowFloorStory()},480);
     },420);
   }
@@ -408,11 +443,11 @@
 
   function travelByCloud(target){
     if(!state.visitedFloors?.includes(target)||target===state.floor)return;closeModal();busy=true;const transition=$('#floorTransition');transition.className='floor-transition cloud show';
-    $('#transitionLabel').textContent='筋斗云 · 腾云归返';$('#transitionFloor').textContent=target;sound('stairs');setTimeout(()=>{state.floor=target;state.pos={x:1,y:9};addLog('筋斗云',`翻身踏云，返回第 ${target} 难。`,'good');render();setTimeout(()=>{transition.className='floor-transition hidden';busy=false},480)},420);
+    $('#transitionLabel').textContent='筋斗云 · 腾云归返';$('#transitionFloor').textContent=target;sound('stairs');setTimeout(()=>{state.floor=target;state.pos={x:1,y:9};addLog('筋斗云',`翻身踏云，返回第 ${target} 难。`,'good');markCheckpoint();render();setTimeout(()=>{transition.className='floor-transition hidden';busy=false},480)},420);
   }
 
   function discoverSecret(e){
-    const n=5+Math.floor(state.floor/15)*2;
+    const n=secretBonus(state.floor);
     if(e.secret===0){state.atk+=n;addLog('隐藏宝物',`石板下藏着一截定海神铁，攻击提升 ${n}。`,'good');toast('发现隐藏宝物：定海神铁')}
     else if(e.secret===1){state.def+=n;addLog('隐藏宝物',`墙缝中封着一片护心龙鳞，防御提升 ${n}。`,'good');toast('发现隐藏宝物：护心龙鳞')}
     else{state.coin+=18+state.floor;state.keys.yellow++;showKeyNotice('yellow');addLog('隐藏宝物','暗格里藏着功德钱与一把黄钥匙。','good');toast('发现石板暗格')}
@@ -445,12 +480,39 @@
 
   const artifactCount=id=>state.artifacts?.[id]?.count||0;
   const skillOwned=id=>!!state.skills?.[id];
+  const getDifficulty=()=>difficultyBook[state?.difficulty]||difficultyBook.normal;
   const companionAidBook={
     bajie:{name:'猪八戒',skill:'九齿钉耙',ratio:.12},
     shaseng:{name:'沙悟净',skill:'降妖宝杖',ratio:.10},
     bailong:{name:'小白龙',skill:'白龙吐息',ratio:.14}
   };
-  function getTightFilletBacklash(random=Math.random){return artifactCount('tight-fillet')&&random()<.22?Math.min(state.hp,Math.max(1,Math.floor(state.maxHp*.08))):0}
+  // ==== 数值规则：游戏与 tests/balance-sim.mjs 共用同一份实现 ====
+  function applyDifficulty(e){const m=getDifficulty().enemy;return{...e,hp:Math.max(1,Math.round(e.hp*m.hp)),def:Math.round(e.def*m.def)}}
+  const potionHeal=floor=>Math.round((150+floor*30)*getDifficulty().potion);
+  const floorEntryHeal=()=>Math.floor(state.maxHp*getDifficulty().entryHeal);
+  const secretBonus=floor=>6+Math.floor(floor/9)*4;
+  function getBattleRewards(e,floor){
+    const bonus=e.elite?e.reward||{}:{};
+    return{atk:e.elite?(bonus.atk||0):e.boss?10+Math.floor(floor/9)*3:0,def:e.elite?(bonus.def||0):e.boss?7+Math.floor(floor/9)*2:0,hp:bonus.hp||0,red:bonus.red||0,
+      xp:e.elite?60+floor*4:e.boss?18+floor*2:5+Math.ceil(floor/4)};
+  }
+  function getShopOffers(floor){
+    const tier=Math.max(1,Math.floor(floor/10)),n=state.shopBuys||0,cost=20+n*12+n*n;
+    return{atk:{gain:6+tier*6,cost},def:{gain:5+tier*5,cost},hp:{gain:300+tier*300,cost:Math.ceil(cost*.6)}};
+  }
+  function getTightFilletBacklash(loss,random=Math.random){
+    if(!artifactCount('tight-fillet')||loss<=0||random()>=.22)return 0;
+    const amount=Math.max(1,Math.floor(loss*.5));
+    return getDifficulty().backlashLethal?Math.min(state.hp,amount):Math.max(0,Math.min(amount,Math.floor(state.hp)-loss-1));
+  }
+  // 六耳是“另一个你”：属性照你此刻的攻防生成，并在战前回满气血，因此任何养成路线都能打赢，只是代价随难度变化。
+  function getSixEarStats(){
+    const rounds=12,base={...sixEarBoss,def:Math.floor(state.atk*.55),atk:0,hp:1};
+    base.hp=Math.max(1,getBattleEffects(base).heroHit)*rounds;
+    const target=Math.floor(state.maxHp*getDifficulty().sixEarLoss/(rounds-1));let lo=0,hi=state.def*4+target*4+100;
+    while(lo<hi){const mid=Math.ceil((lo+hi)/2);if(getBattleEffects({...base,atk:mid}).enemyHit<=target)lo=mid;else hi=mid-1}
+    return{...base,atk:lo};
+  }
   function getCompanionAid(e,random=Math.random){
     const available=(state.companions||[]).filter(id=>companionAidBook[id]);
     if(!available.length||random()>=.5)return null;
@@ -467,7 +529,7 @@
     else damageBoost+=artifactCount('demon-staff')?.18:0;
     const effectiveDef=Math.max(0,Math.floor(e.def*(1-armorPierce))),heroHit=Math.max(0,Math.floor(state.atk*(1+damageBoost))-effectiveDef);
     const openingDamage=Math.min(e.hp-1,Math.floor(heroHit*Math.min(.6,rake*.1)+e.hp*(artifactCount('fire-spear')?.08:0)));
-    const enemyHit=Math.max(0,Math.floor(Math.max(0,e.atk*(1-enemyWeak)-state.def)*(1-reduction)));
+    const enemyHit=Math.max(0,Math.floor(Math.max(0,e.atk*(1-enemyWeak)-state.def)*(1-reduction)*getDifficulty().enemy.dmg));
     const triggers=[];
     if(armorPierce)triggers.push({name:skillOwned('fiery-eyes')?'火眼破妄':'破甲真锋',text:`金光透甲，无视 ${Math.round(armorPierce*100)}% 防御。`});
     if(openingDamage)triggers.push({name:artifactCount('fire-spear')?'真火横扫':'天蓬横扫',text:`法宝先发，开场造成 ${openingDamage} 伤害。`,damage:openingDamage});
@@ -490,12 +552,15 @@
     if(state.hasMirror&&projectedLoss>=state.hp){
       busy=true;showBattleBlocked(`照妖镜判定：此战必败`,`预计损失 ${projectedLoss} 气血，当前仅余 ${Math.floor(state.hp)}。提升防御或补充气血后再战。`);addLog('镜示危机',`${e.name}不可强攻，预计损失 ${projectedLoss} 气血。`,'danger');return false;
     }
+    if(!state.hasMirror&&getDifficulty().lethalGuard&&(heroHit<=0||projectedLoss>=state.hp)){
+      busy=true;showBattleBlocked('观音护持：此战凶险','杨柳枝轻轻一拂，把你拦在妖怪面前。“猴头，此妖现在还斗不过，先去别处历练吧。”');addLog('观音护持',`${e.name}暂不可敌，已被拦下。`,'danger');return false;
+    }
     if(heroHit<=0&&enemyHit<=0){
       busy=true;showBattleBlocked('双方均无法破防','金箍棒与妖怪攻势都无法造成伤害，此战只能暂且作罢。');return false;
     }
 
     busy=true;
-    const backlashDamage=getTightFilletBacklash(),startHeroHp=Math.max(0,state.hp-backlashDamage);
+    const backlashDamage=getTightFilletBacklash(projectedLoss),startHeroHp=Math.max(0,state.hp-backlashDamage);
     const defeated=heroHit<=0||projectedLoss>=startHeroHp;
     const combatRounds=startHeroHp<=0?0:defeated?Math.ceil(startHeroHp/enemyHit):victoryRounds;
     const counterRounds=defeated?combatRounds:Math.max(0,combatRounds-1);
@@ -528,11 +593,7 @@
       state.hp=0;appendBattleLog('败亡',`${e.name}仍余 ${shownEnemyHp} 气血，悟空力竭倒下。`,'enemy');if(showRescueHairRevival(e,shownEnemyHp))return false;showBattleDeath(e,shownEnemyHp);return false;
     }
 
-    const bonus=e.elite?e.reward||{}:{};
-    const atkGain=e.elite?(bonus.atk||0):e.boss?10+Math.floor(state.floor/9)*3:0;
-    const defGain=e.elite?(bonus.def||0):e.boss?7+Math.floor(state.floor/9)*2:0;
-    const hpGain=bonus.hp||0,redGain=bonus.red||0;
-    const xpGain=e.elite?60+state.floor*4:e.boss?18+state.floor*2:5+Math.ceil(state.floor/4);
+    const rewards=getBattleRewards(e,state.floor),{atk:atkGain,def:defGain,hp:hpGain,red:redGain,xp:xpGain}=rewards;
     const loss=projectedLoss;
     state.hp=startHeroHp-loss;state.coin+=e.coin;state.atk+=atkGain;state.def+=defGain;state.maxHp+=hpGain;state.hp+=hpGain;state.keys.red+=redGain;
     const progress=gainExperience(xpGain);if(!e.hiddenBoss)markRemoved(e.x,e.y);
@@ -543,7 +604,7 @@
     $('#battleKicker').textContent=e.elite?'远古劫主已伏':e.boss?'大难已破':'战斗胜利';
     $('#battleReward').innerHTML=`<strong>胜利奖励</strong>${e.relic?`<div class="boss-relic-preview"><i style="--relic-art:url('${itemArt(e.relic.art)}')"></i><span>封印解除<br><b>${e.relic.name}</b>可拾取</span></div>`:''}<div><span>功德 <b>+${e.coin}</b></span><span>修为 <b>+${xpGain}</b></span><span>战斗损伤 <b>-${loss}</b></span>${backlashDamage?`<span class="loss">紧箍反噬 <b>-${backlashDamage}</b></span>`:''}${e.boss?`<span>攻击 <b>+${atkGain}</b></span><span>防御 <b>+${defGain}</b></span>`:''}${hpGain?`<span>气血上限 <b>+${hpGain}</b></span>`:''}${redGain?`<span>红钥匙 <b>+${redGain}</b></span>`:''}${progress.levels?`<span>等级 <b>+${progress.levels}</b></span>`:''}</div>`;
     $('#battleReward').classList.remove('hidden');
-    const done=$('#battleContinue');done.textContent=e.hiddenBoss?'收棒 · 直面本心':e.final?'渡过最后心关':e.boss?'击破封印 · 收取法宝':'收下奖励';done.classList.remove('hidden');done.onclick=()=>{closeBattleScene();state.pos={x:e.x,y:e.y};state.steps++;busy=false;render();if(e.hiddenBoss||e.final){winGame();return}if(redGain)showKeyNotice('red');if(progress.levels)setTimeout(()=>showGainEffect('level','修为提升',`等级提升至 LV ${state.level}`),redGain?450:0);if(e.revelation&&!state.flags.revealed){state.flags.revealed=true;save();setTimeout(()=>showRevelation(e.revelation),redGain||progress.levels?900:400)}};
+    const done=$('#battleContinue');done.textContent=e.hiddenBoss?'收棒 · 直面本心':e.final?'渡过最后心关':e.boss?'击破封印 · 收取法宝':'收下奖励';done.classList.remove('hidden');done.onclick=()=>{closeBattleScene();state.pos={x:e.x,y:e.y};state.steps++;busy=false;render();if(e.hiddenBoss||e.final){winGame();return}if(redGain)showKeyNotice('red');if(progress.levels)setTimeout(()=>showGainEffect('level','修为提升',`等级提升至 LV ${state.level}`),redGain?450:0);if(e.revelation&&!state.flags.revealed){state.flags.revealed=true;save();setTimeout(()=>showRevelation(e.revelation),redGain||progress.levels?900:400)}else if(e.elite&&!state.flags.shardHintSeen){state.flags.shardHintSeen=true;save();setTimeout(showShardHint,redGain||progress.levels?900:400)}else if(e.boss&&!e.elite&&e.defeat)setTimeout(()=>showBossAftermath(e),redGain||progress.levels?900:350)};
     return false;
   }
 
@@ -558,8 +619,9 @@
     window.JourneyAudio?.duck(true);if(e.boss)sound('bossIntro');
   }
 
+  const strengthenTips='变强之法：回头清理旧关残妖换取修为，击败各域 Boss 收取封印法宝，打开藏宝室，或到土地庙以功德换取仙缘。';
   function showBattleBlocked(title,text){
-    $('#battleKicker').textContent='暂不可敌';$('#battleLog').innerHTML=`<div class="battle-warning"><strong>${title}</strong><p>${text}</p></div>`;
+    $('#battleKicker').textContent='暂不可敌';$('#battleLog').innerHTML=`<div class="battle-warning"><strong>${title}</strong><p>${text}</p><small>${strengthenTips}${state.skills?.['rescue-hair']?.charges&&state.hp<hairHealLine()?'　气血告急时，也可点开「救命毫毛」主动疗伤。':''}</small></div>`;
     const done=$('#battleContinue');done.textContent='暂且退避';done.classList.remove('hidden');done.onclick=()=>{closeBattleScene();busy=false};sound('bump');
   }
 
@@ -572,8 +634,20 @@
 
   function showBattleDeath(e,enemyHp){
     const scene=$('#battleScene');scene.classList.remove('artifact-skill');scene.classList.add('defeated');$('#battleKicker').textContent='大圣陨落';
-    $('#battleReward').innerHTML=`<div class="battle-death"><strong>此劫未渡</strong><p>悟空倒在 <b>${e.name}</b> 面前，妖怪尚余 <b>${enemyHp}</b> 气血。<br>此世行程终结，只能从第一难重新来过。</p></div>`;
-    $('#battleReward').classList.remove('hidden');const done=$('#battleContinue');done.textContent='重走西行路';done.classList.remove('hidden');done.onclick=()=>{closeBattleScene();startNew()};sound('death');
+    const chapterMode=getDifficulty().death==='chapter',point=chapterMode?state.checkpoints?.chapter:state.checkpoints?.floor,target=point?.floor||1;
+    $('#battleReward').innerHTML=`<div class="battle-death"><strong>此劫未渡</strong><p>悟空倒在 <b>${e.name}</b> 面前，妖怪尚余 <b>${enemyHp}</b> 气血。<br>心神退回${chapterMode?'本难域起点':'本难入口'}：第 ${target} 难，气血与行囊恢复到当时的样子。</p></div>`;
+    $('#battleReward').classList.remove('hidden');const done=$('#battleContinue');done.textContent=chapterMode?'退回本域重来':'退回本难重来';done.classList.remove('hidden');done.onclick=()=>{closeBattleScene();restoreCheckpoint(point)};sound('death');
+  }
+  function snapshotState(){const {checkpoints,log,...rest}=state;return JSON.parse(JSON.stringify(rest))}
+  // 每次落脚新的一难都记一份“入口快照”；困难模式只在首次踏入某难域的第一难时更新难域快照。
+  function markCheckpoint(firstVisit=false){
+    if(!state||state.debug)return;state.checkpoints=state.checkpoints||{};const snap=snapshotState();state.checkpoints.floor=snap;
+    if(!state.checkpoints.chapter||firstVisit&&(state.floor-1)%9===0)state.checkpoints.chapter=snap;
+  }
+  function restoreCheckpoint(point){
+    if(!point){startNew();return}const checkpoints=state.checkpoints,log=state.log,deaths=(state.deaths||0)+1;
+    state={...JSON.parse(JSON.stringify(point)),checkpoints,log,deaths};if(getDifficulty().death==='chapter')state.checkpoints.floor=JSON.parse(JSON.stringify(point));
+    addLog('心神回溯',`第 ${deaths} 次败亡，退回第 ${state.floor} 难重整旗鼓。`,'danger');busy=false;render();toast(`已退回第 ${state.floor} 难`);
   }
 
   function closeBattleScene(){$('#battleScene').className='battle-scene hidden';$('#battleHeroWrap').className='battle-sprite-wrap';$('#battleEnemyWrap').className='battle-sprite-wrap';window.JourneyAudio?.duck(false)}
@@ -593,12 +667,11 @@
   }
 
   function collect(e){
-    const scale=1+Math.floor(state.floor/12);
     sound({mirror:'relic',skill:'skill',bossRelic:'relic',potion:'heal',gemAtk:'relic',gemDef:'relic'}[e.item]||'key');
     if(e.item==='mirror'){state.hasMirror=true;delete state.artifacts?.['demon-mirror'];showGainEffect('mirror','照妖镜',`洞察真形 · 妖鉴已开启胜负预估`,'demon-mirror');addLog('神器','获得照妖镜，妖鉴现可提前判断胜负与损伤。','good')}
     else if(e.item==='skill'){unlockSkill(e.skillId);showGainEffect('skill',skillBook[e.skillId].name,skillBook[e.skillId].detail,e.art);addLog('神通',`八卦炉旧火重燃，悟空唤醒「${skillBook[e.skillId].name}」。`,'good');showStoryReward('八卦炉旧火','炉火烧不死我，只会让我看得更清。',e.skillId)}
     else if(e.item==='bossRelic'){const gained=registerArtifact(e),reward=gained.reward;showGainEffect('relic',e.name,`${gained.definition.skill}　攻 +${reward.atk||0}　防 +${reward.def||0}　气血 +${reward.hp||0}`,e.art);addLog('劫主法宝',`收服${e.name}，获得技能「${gained.definition.skill}」。`,'good')}
-    else if(e.item==='potion'){const gain=120*scale;state.hp+=gain;state.maxHp=Math.max(state.maxHp,state.hp);showGainEffect('peach','大蟠桃',`气血 +${gain}`,'peach');addLog('仙果',`蟠桃恢复 ${gain} 气血。`,'good')}
+    else if(e.item==='potion'){const gain=potionHeal(state.floor);state.hp+=gain;state.maxHp=Math.max(state.maxHp,state.hp);showGainEffect('peach','大蟠桃',`气血 +${gain}`,'peach');addLog('仙果',`蟠桃恢复 ${gain} 气血。`,'good')}
     else if(e.item==='gemAtk'||e.item==='gemDef'){const gained=registerArtifact(e),reward=gained.reward;showGainEffect(e.item==='gemAtk'?'attack':'defense',gained.definition.name,`${gained.definition.skill} · 第 ${gained.count} 层　攻 +${reward.atk||0}　防 +${reward.def||0}　气血 +${reward.hp||0}`,e.art);addLog('法宝',`${gained.definition.name}收入法宝栏，「${gained.definition.skill}」叠至 ${gained.count} 层。`,'good')}
     else{state.keys[e.item]++;addLog('拾取',`获得一把${doorName(e.item)}钥匙。`,'good');showKeyNotice(e.item)}
   }
@@ -609,7 +682,11 @@
     if(['bajie','shaseng','bailong'].includes(e.npc)&&!state.companions.includes(e.npc))state.companions.push(e.npc);
     let text=e.text;
     if(e.npc==='shaseng'&&state.floor===78&&state.flags?.shaRedeemed)text='大师兄，流沙河那一战，你替我斩了那个不愿想起的旧我。师父就在前方，我只能送你到这里了。';
-    ui.oracle.textContent=`${e.name}：${text}`;addLog('相助',`${e.name}略施援手。`,'good');toast(`${e.name}送来一份助力`);sound('helper');
+    if(e.npc==='taibai'&&state.floor===69&&state.flags?.revealed)text='大圣，老夫早说过，这塔是你自己。可明知是心魔，也得一难一难走完——金丹赠你，最后这段路，老夫便不跟了。';
+    const statNames={atk:'攻击',def:'防御',hp:'气血',yellow:'黄钥匙',blue:'蓝钥匙',red:'红钥匙'},gifts=Object.entries(reward).map(([k,v])=>`${statNames[k]} +${v}`).join('　');
+    const joined=['bajie','shaseng','bailong'].includes(e.npc)?'<br><small class="scene-hint">此后每场战斗，已结缘的同伴有 50% 概率出手助阵。</small>':'';
+    ui.oracle.textContent=`${e.name}：${text}`;addLog('相助',`${e.name}送来助力：${gifts}。`,'good');sound('helper');
+    showStoryScene({npc:e.npc,eyebrow:`西行旧友 · 第 ${state.floor} 难`,title:e.name,body:`“${text}”${joined}`,page:gifts,button:'谢过相助'});
   }
 
   function unlockSkill(id){
@@ -618,14 +695,14 @@
 
   function meetMentor(e){
     let rewardId=e.skillId,rewardName,rewardDetail;
-    if(e.artifactId){const gained=registerArtifact({artifactId:e.artifactId,art:e.artifactId,name:artifactBook[e.artifactId].name}),reward=gained.reward;rewardId=e.artifactId;rewardName=artifactBook[e.artifactId].name;rewardDetail=`攻击 +${reward.atk}；战斗时可能遭受紧箍反噬。`}
+    if(e.artifactId){const gained=registerArtifact({artifactId:e.artifactId,art:e.artifactId,name:artifactBook[e.artifactId].name}),reward=gained.reward;rewardId=e.artifactId;rewardName=artifactBook[e.artifactId].name;rewardDetail=`攻击 +${reward.atk}；受伤的战斗可能遭受紧箍反噬。`}
     else{unlockSkill(e.skillId);rewardName=skillBook[e.skillId].name;rewardDetail=e.skillId==='rescue-hair'?'获得三次败亡复生机会。':skillBook[e.skillId].detail}
     ui.oracle.textContent=`${e.name}：${e.text}`;addLog('传法',`${e.name}传下「${rewardName}」。`,'good');sound('helper');showStoryReward(e.title,e.text,rewardId,rewardDetail,e.id);
   }
 
-  function showStoryScene({art,npc,eyebrow,title,body,button='继续',page='',onDone}){
+  function showStoryScene({art,npc,sprite,eyebrow,title,body,button='继续',page='',onDone}){
     const banner=art?`<div class="scene-art"><img src="assets/${art}" alt="" /></div>`:'';
-    const face=npc?`<span class="story-npc" style="--story-npc:url('${npcArt(npc)}')"></span>`:'';
+    const face=npc?`<span class="story-npc" style="--story-npc:url('${npcArt(npc)}')"></span>`:sprite?`<span class="game-sprite story-fallen" style="--sprite:url('assets/sprites/${sprite}.png')"></span>`:'';
     showModal(`<div class="story-scene">${banner}${face}<small>${eyebrow||''}</small><h2>${title}</h2><p>${body}</p>${page?`<div class="scene-page">${page}</div>`:''}<button class="pixel-btn primary" data-scene-done>${button}</button></div>`);
     ui.modalContent.querySelector('[data-scene-done]').onclick=()=>(onDone||closeModal)();
   }
@@ -633,7 +710,7 @@
     const pages=[
       {art:'journey-tower-keyart.png',eyebrow:'西游 · 八十一难',title:'取经路断',body:'大唐贞观年间，玄奘法师奉旨西行取经。一路降妖伏魔，九九八十一难，眼看只差抵达灵山雷音寺的最后一程。'},
       {art:'journey-tower-keyart.png',eyebrow:'变故',title:'灵山倒悬',body:'就在雷音寺前，一股无名业障骤然卷起，掳走了唐僧。佛光尽灭，整座灵山轰然倒悬，化作一座深不见底的妖塔——八十一难，尽数封锁其中。'},
-      {art:'journey-tower-keyart.png',eyebrow:'你的使命',title:'独闯妖塔',body:'你是齐天大圣孙悟空。金箍棒在手，唯有逐层闯过这八十一难，才能救回师父。八戒、沙僧、白龙、太白只能在途中偶尔相助——这一程，终究要你自己走完。'}
+      {art:'journey-tower-keyart.png',eyebrow:`你的使命 · ${getDifficulty().name}`,title:'独闯妖塔',body:`你是齐天大圣孙悟空。唯有逐层闯过这八十一难，才能救回师父。八戒、沙僧、白龙、太白只能在途中偶尔相助——这一程，终究要你自己走完。<br><em class="intro-line">${getDifficulty().introLine}</em>`}
     ];
     let i=0;
     const step=()=>{const p=pages[i],last=i===pages.length-1;showStoryScene({art:p.art,eyebrow:p.eyebrow,title:p.title,body:p.body,button:last?'踏入第一难':'继续',page:`${i+1} / ${pages.length}`,onDone:()=>{if(last)done();else{i++;step()}}})};
@@ -643,15 +720,36 @@
     sound('reveal');
     showStoryScene({art:'midpoint-revelation.png',npc:'taibai',eyebrow:'塔中真言 · 道破天机',title:'原来这塔，是你自己',body:`“${text}”`,button:'怔在原地'});
   }
+  const chapterNumerals=['一','二','三','四','五','六','七','八','九'];
   function maybeShowFloorStory(){
-    state.flags=state.flags||{shards:0};
-    if(state.floor!==55||state.flags.lionCamelSeen)return;
-    state.flags.lionCamelSeen=true;save();sound('reveal');
-    showStoryScene({art:'lion-camel-despair.png',eyebrow:'第七难域 · 狮驼岭',title:'尸山遮断西行路',body:'狮驼国中不见炊烟，只见白骨堆成城墙。这里的妖魔并不只是拦路——它们要你相信，取经人走到这里，十个便会死十个。悟空第一次握紧金箍棒，却没有立刻说出那句“怕什么”。',button:'踏过尸山'});
+    state.flags={shards:0,chaptersSeen:[],...state.flags};
+    if(state.floor===TOTAL_FLOORS&&!state.flags.summitSeen){state.flags.summitSeen=true;save();showSummitScene();return}
+    const index=Math.floor((state.floor-1)/9);
+    if((state.floor-1)%9!==0||state.flags.chaptersSeen.includes(index))return;
+    state.flags.chaptersSeen.push(index);if(index===6)state.flags.lionCamelSeen=true;save();showChapterScene(index);
+  }
+  function showChapterScene(index){
+    const chapter=chapters[index],story=chapterStories[index],shards=state.flags.shards||0;
+    let body=state.flags.revealed&&story.revealed?story.revealed:story.body;
+    if(index===8)body+=shards>=3?'<br><br>怀中三片心魔残片同时发烫——塔顶等着你的，恐怕不只是如来。':`<br><br>心魔残片 ${shards}/3。若想看清塔顶的全部真相，也许该先回头，了结那几尊远古劫主。`;
+    sound(index===6?'reveal':'stairs');
+    showStoryScene({art:story.art,npc:story.art?'':story.npc,eyebrow:`第${chapterNumerals[index]}难域 · ${chapter.name} · 心猿「${story.stage}」`,title:story.title,body,button:index===6?'踏过尸山':`进入${chapter.name}`,page:`${chapter.floors} 难`});
+  }
+  function showSummitScene(){
+    sound('reveal');
+    showStoryScene({npc:'tangseng',eyebrow:'第八十一难 · 雷音寺前',title:'佛光普照，气血尽复',body:'最后一级云梯走完，灵山的佛光第一次毫无遮拦地照在你身上——一路的伤，在这光里尽数愈合。雷音寺前，“如来”端坐不动；更远处，师父的身影隐约可见。<br>这一战，没有退路，也不需要退路。',button:'握紧金箍棒'});
+  }
+  function showBossAftermath(e){
+    const index=Math.floor((state.floor-1)/9),next=chapters[index+1];
+    showStoryScene({sprite:e.sprite,eyebrow:`第${chapterNumerals[index]}难域 · 心魔一破`,title:`${e.name} · 伏`,body:`“${e.defeat}”${e.relic?`<br><br><small class="scene-hint">封印已解：${e.relic.name}就在一旁，记得收下。</small>`:''}${next?`<br><small class="scene-hint">再往上，便是${next.name}。</small>`:''}`,button:'继续西行'});
+  }
+  function showShardHint(){
+    sound('relic');
+    showStoryScene({npc:'taibai',eyebrow:'心魔残片 · 1 / 3',title:'一片与你同源的残心',body:'劫主倒下的地方，留下一片微微发烫的碎片。太白金星拈须道：“这是你心里掉出来的东西。塔中共有三片，分别在三尊远古劫主身上——集齐了，塔顶才会露出真正的模样。”',page:'远古劫主：第 4、11、17 难',button:'收好残片'});
   }
   function showSixEarEncounter(){
     sound('reveal');
-    showStoryScene({art:'mind-demon-final.png',eyebrow:'三片残心 · 真相现形',title:'宝座上，是另一个你',body:'三片心魔残片同时发亮。如来的法相从中央裂开，一半仍是佛，一半却生出猴王的金瞳。阴影中，六耳猕猴提棒起身：“世人都说真假美猴王，可你我之间，从来没有真假——只有你敢不敢认。”',button:'直面二心',onDone:()=>{closeModal();runBattle({...sixEarBoss,x:state.pos.x,y:state.pos.y})}});
+    showStoryScene({art:'mind-demon-final.png',eyebrow:'三片残心 · 真相现形',title:'宝座上，是另一个你',body:'三片心魔残片同时发亮。如来的法相从中央裂开，一半仍是佛，一半却生出猴王的金瞳。阴影中，六耳猕猴提棒起身：“世人都说真假美猴王，可你我之间，从来没有真假——只有你敢不敢认。”',button:'直面二心',onDone:()=>{closeModal();state.hp=Math.max(state.hp,state.maxHp);render();runBattle({...getSixEarStats(),x:state.pos.x,y:state.pos.y})}});
   }
   function showStoryReward(title,text,rewardId,rewardDetail='',npc=''){
     const skill=skillBook[rewardId],artifact=artifactBook[rewardId],item=skill||artifact,art=item?.art||rewardId;
@@ -659,9 +757,9 @@
   }
 
   function openShop(){
-    const atkCost=30+Math.floor(state.floor/10)*8,defCost=30+Math.floor(state.floor/10)*8,hpCost=22+Math.floor(state.floor/10)*6;
-    showModal(`<div class="shop-heading"><span class="ui-art npc-art shop-portrait" style="--ui-art:url('${npcArt('landgod')}')"></span><div><h2>土地庙</h2><p>土地公捻须道：功德可换些仙缘，但切莫贪多。</p></div></div><div class="modal-actions shop-offers"><button class="pixel-btn" data-buy="atk" data-cost="${atkCost}"><i class="shop-offer-art" style="--offer-art:url('${itemArt('three-point-blade')}')"></i>攻击 +12<br><small>${atkCost} 功德</small></button><button class="pixel-btn" data-buy="def" data-cost="${defCost}"><i class="shop-offer-art" style="--offer-art:url('${itemArt('dragon-shield')}')"></i>防御 +10<br><small>${defCost} 功德</small></button><button class="pixel-btn" data-buy="hp" data-cost="${hpCost}"><i class="shop-offer-art" style="--offer-art:url('${itemArt('peach')}')"></i>气血 +500<br><small>${hpCost} 功德</small></button></div>`);
-    ui.modalContent.querySelectorAll('[data-buy]').forEach(btn=>btn.onclick=()=>{const cost=+btn.dataset.cost;if(state.coin<cost){toast('功德不足');return}state.coin-=cost;if(btn.dataset.buy==='atk')state.atk+=12;if(btn.dataset.buy==='def')state.def+=10;if(btn.dataset.buy==='hp'){state.hp+=500;state.maxHp+=500}addLog('土地庙','以功德换得一份仙缘。','good');closeModal();render()});
+    const offers=getShopOffers(state.floor),button=(kind,art,label)=>`<button class="pixel-btn" data-buy="${kind}"${state.coin<offers[kind].cost?' disabled':''}><i class="shop-offer-art" style="--offer-art:url('${itemArt(art)}')"></i>${label} +${offers[kind].gain}<br><small>${offers[kind].cost} 功德</small></button>`;
+    showModal(`<div class="shop-heading"><span class="ui-art npc-art shop-portrait" style="--ui-art:url('${npcArt('landgod')}')"></span><div><h2>土地庙</h2><p>土地公捻须道：功德可换些仙缘，但每求一次，香火钱便贵上一分。<br><small>当前功德 ${state.coin} · 已求仙缘 ${state.shopBuys||0} 次</small></p></div></div><div class="modal-actions shop-offers">${button('atk','three-point-blade','攻击')}${button('def','dragon-shield','防御')}${button('hp','peach','气血')}</div>`);
+    ui.modalContent.querySelectorAll('[data-buy]').forEach(btn=>btn.onclick=()=>{const kind=btn.dataset.buy,offer=getShopOffers(state.floor)[kind];if(state.coin<offer.cost){toast('功德不足');return}state.coin-=offer.cost;state.shopBuys=(state.shopBuys||0)+1;if(kind==='atk')state.atk+=offer.gain;if(kind==='def')state.def+=offer.gain;if(kind==='hp'){state.hp+=offer.gain;state.maxHp+=offer.gain}addLog('土地庙',`以 ${offer.cost} 功德换得${{atk:'攻击',def:'防御',hp:'气血'}[kind]} +${offer.gain}。`,'good');sound('helper');render();openShop()});
   }
 
   function showBestiary(){
@@ -689,7 +787,7 @@
     const debugButton=ui.modalContent.querySelector('[data-action=debug]');if(debugButton)debugButton.onclick=showDebugPanel;
     const cloudButton=ui.modalContent.querySelector('[data-action=cloud]');if(cloudButton)cloudButton.onclick=showCloudTravel;
   }
-  function showHelp(){showModal(`<h2>西行要诀</h2><p><b>移动：</b>使用 WASD、方向键或屏幕方向按钮。<br><b>大圣神通：</b>菩提、观音与八卦炉旧火会唤醒筋斗云、火眼金睛和救命毫毛。点击左侧神通图标查看或使用。<br><b>筋斗云：</b>只能返回本次西行已经到达过的关卡；移动端可从菜单使用。<br><b>紧箍咒：</b>永久提高攻击，但每场战斗有 22% 概率反噬 8% 最大气血，照妖镜无法预知。<br><b>照妖镜：</b>战斗中始终显示双方气血与攻防；未取得时妖鉴只能辨认名号，取得后会在妖鉴顶部显示并预估胜负。照妖镜不占法宝栏。<br><b>战斗：</b>无镜强攻可能战死；三根救命毫毛可自动替命并退战。<br><b>奇遇：</b>每个选择都会提前列出永久奖励，完成后还会显示本次实际所得。<br><b>DEBUG：</b>标题页可进入验关模式，通过顶部“DEBUG · 跳关”在 1—81 难间传送。调试进度不会覆盖正式存档。<br><b>存档：</b>正式模式每一步都会自动保存。</p>`)}
+  function showHelp(){const d=getDifficulty();showModal(`<h2>西行要诀</h2><p><b>当前难度：</b>${d.name} · ${d.title}（${d.rules.join('；')}）。<br><b>移动：</b>使用 WASD、方向键或屏幕方向按钮。<br><b>钥匙：</b>每层三道主路封门各有一把钥匙在门前；藏宝门若与未开的主门同色，会自动为主门预留一把，不会因误开藏宝门而卡关。<br><b>大圣神通：</b>菩提、观音与八卦炉旧火会唤醒筋斗云、火眼金睛和救命毫毛。点击左侧神通图标查看或使用。<br><b>筋斗云：</b>只能返回本次西行已经到达过的关卡；移动端可从菜单使用。<br><b>紧箍咒：</b>永久提高攻击；受伤的战斗有 22% 概率反噬，额外承受本战伤害的一半，照妖镜无法预知。<br><b>照妖镜：</b>战斗中始终显示双方气血与攻防；取得后会预估胜负，并拦下必败之战。照妖镜不占法宝栏。<br><b>救命毫毛：</b>战败时自动替命；气血低于 35% 时也可主动拔毛疗伤。<br><b>败亡：</b>${d.death==='chapter'?'退回本难域第一难入口时的状态':'退回本难入口时的状态'}，不会从第一难重来。<br><b>变强：</b>${strengthenTips}土地庙每求一次，价格都会上涨。<br><b>奇遇：</b>每个选择都会提前列出永久奖励，完成后还会显示本次实际所得。<br><b>DEBUG：</b>标题页可进入验关模式，通过顶部“DEBUG · 跳关”在 1—81 难间传送。调试进度不会覆盖正式存档。<br><b>存档：</b>正式模式每一步都会自动保存。</p>`)}
 
   function winGame(){
     const shards=state.flags?.shards||0;
@@ -705,7 +803,7 @@
       mi:{title:'八十一难 · 心猿成魔',body:'三根救命毫毛早已耗尽，你是被一次次替命的金光，硬生生拖到了塔顶。当最后一棒落下，你忽然分不清自己究竟救了谁。塔没有崩，它只是换了个主人——下一个闯进来的人，会在妖魔的眼里，看见一只似曾相识的猴子。'}
     };
     const data=endings[ending];
-    showModal(`<div class="ending-art ${ending}"></div><h2>${data.title}</h2><p>${data.body}</p><p>通关记录：${state.steps} 步 · ${minutes} 分钟 · 剩余气血 ${Math.floor(state.hp)} · 心魔残片 ${shards}/3</p><div class="modal-actions"><button class="pixel-btn primary" data-action="again">再历一世</button><button class="pixel-btn" data-action="title">返回标题</button></div>`);
+    showModal(`<div class="ending-art ${ending}"></div><h2>${data.title}</h2><p>${data.body}</p><p>通关记录：${getDifficulty().name}难度 · ${state.steps} 步 · ${minutes} 分钟 · 败亡回溯 ${state.deaths||0} 次 · 心魔残片 ${shards}/3</p>${shards<3?'<p class="scene-hint">心魔残片未齐，塔顶的真相只露出了一半。再历一世时，不妨回头了结那三尊远古劫主。</p>':''}<div class="modal-actions"><button class="pixel-btn primary" data-action="again">再历一世</button><button class="pixel-btn" data-action="title">返回标题</button></div>`);
     ui.modalContent.querySelector('[data-action=again]').onclick=startNew;ui.modalContent.querySelector('[data-action=title]').onclick=()=>{closeModal();ui.game.classList.add('hidden');ui.title.classList.remove('hidden');pauseBgm();renderTrialCatalog()}}
 
   function updateCompanions(){document.querySelectorAll('.companion').forEach(n=>{const active=state.companions.includes(n.dataset.id);n.classList.toggle('locked',!active);if(active)n.querySelector('small').textContent='已结缘 · 50% 概率助阵'})}
@@ -721,9 +819,14 @@
     root.innerHTML=entries.map(entry=>{const skill=skillBook[entry.id],charges=entry.id==='rescue-hair'?`<b>${entry.charges}</b>`:'';return `<button class="skill-slot" data-skill="${entry.id}" title="${skill.name} · ${skill.teacher}"><i style="--skill-art:url('${itemArt(skill.art)}')"></i><span>${skill.name}</span>${charges}</button>`}).join('')+Array.from({length:emptyCount},()=>'<span class="skill-slot empty" aria-hidden="true"><i></i><span>未悟</span></span>').join('');
     root.querySelectorAll('[data-skill]').forEach(button=>button.onclick=()=>showSkillDetail(button.dataset.skill));
   }
+  const hairHealLine=()=>Math.ceil(state.maxHp*.35);
   function showSkillDetail(id){
     const skill=skillBook[id],entry=state.skills?.[id];if(!skill||!entry)return;const charges=id==='rescue-hair'?`剩余 ${entry.charges} / 3 根`:`传授者：${skill.teacher}`;
-    showModal(`<div class="skill-detail"><span class="skill-detail-art" style="--skill-art:url('${itemArt(skill.art)}')"></span><div><small>大圣神通</small><h2>${skill.name}</h2><strong>${charges}</strong><p>${skill.detail}</p>${skill.active?'<button class="pixel-btn primary" data-use-skill>驾云返回旧关</button>':''}</div></div>`);const use=ui.modalContent.querySelector('[data-use-skill]');if(use)use.onclick=showCloudTravel;
+    const canHeal=id==='rescue-hair'&&entry.charges>0&&state.hp<hairHealLine();
+    const action=skill.active?'<button class="pixel-btn primary" data-use-skill>驾云返回旧关</button>':id==='rescue-hair'?`<button class="pixel-btn primary" data-use-hair${canHeal?'':' disabled'}>拔毛疗伤 · 气血回到 ${hairHealLine()}</button><small class="skill-note">${canHeal?'山穷水尽时可主动使用。':'气血低于 35% 时方可主动使用。'}</small>`:'';
+    showModal(`<div class="skill-detail"><span class="skill-detail-art" style="--skill-art:url('${itemArt(skill.art)}')"></span><div><small>大圣神通</small><h2>${skill.name}</h2><strong>${charges}</strong><p>${skill.detail}</p>${action}</div></div>`);
+    const use=ui.modalContent.querySelector('[data-use-skill]');if(use)use.onclick=showCloudTravel;
+    const hair=ui.modalContent.querySelector('[data-use-hair]');if(hair)hair.onclick=()=>{if(!(entry.charges>0&&state.hp<hairHealLine()))return;entry.charges--;const gain=hairHealLine()-Math.floor(state.hp);state.hp=hairHealLine();addLog('毫毛疗伤',`吹一口仙气，气血回到 ${state.hp}，尚余 ${entry.charges} 根。`,'good');sound('rescue');closeModal();render();showGainEffect('peach','救命毫毛',`气血 +${gain}`,'rescue-hair')};
   }
   function showArtifactDetail(id){
     const item=artifactBook[id],entry=state.artifacts?.[id];if(!item||!entry)return;
@@ -751,10 +854,15 @@
   function closeModal(){ui.modal.classList.add('hidden')}
   function save(){if(state&&!state.debug)localStorage.setItem(SAVE_KEY,JSON.stringify(state));$('#continueBtn').disabled=!localStorage.getItem(SAVE_KEY)}
   function load(){try{return JSON.parse(localStorage.getItem(SAVE_KEY))}catch{return null}}
-  function enterGame(){ui.title.classList.add('hidden');ui.game.classList.remove('hidden');closeModal();$('#battleScene').classList.add('hidden');$('#itemEffect').classList.add('hidden');$('#floorTransition').classList.add('hidden');$('#debugJumpBtn').classList.toggle('hidden',!state.debug);busy=false;render();syncBgm();setTimeout(maybeShowFloorStory,120)}
-  function startNew(){state=freshState();state.log=[{title:'启程',text:'悟空闯入八十一难塔，誓要救回唐僧。',type:'good'}];window.JourneyAudio?.resume();showIntro(()=>enterGame())}
+  function enterGame(){ui.title.classList.add('hidden');ui.game.classList.remove('hidden');closeModal();$('#battleScene').classList.add('hidden');$('#itemEffect').classList.add('hidden');$('#floorTransition').classList.add('hidden');$('#debugJumpBtn').classList.toggle('hidden',!state.debug);busy=false;if(!state.checkpoints?.floor)markCheckpoint(true);render();syncBgm();setTimeout(maybeShowFloorStory,120)}
+  function showDifficultySelect(onPick){
+    const cards=Object.values(difficultyBook).map(d=>`<button type="button" class="difficulty-card ${d.id}" data-difficulty="${d.id}"><span class="difficulty-seal">${d.seal}</span><b>${d.name}</b><em>${d.title}</em><p>${d.summary}</p><ul>${d.rules.map(r=>`<li>${r}</li>`).join('')}</ul></button>`).join('');
+    showModal(`<div class="difficulty-select"><small>选择此世的劫数</small><h2>西行难度</h2><p>三档难度的地图、剧情与结局完全相同，只是妖力与代价不同；每一档都经过完整 81 难通关验证。</p><div class="difficulty-grid">${cards}</div></div>`);
+    ui.modalContent.querySelectorAll('[data-difficulty]').forEach(button=>button.onclick=()=>onPick(button.dataset.difficulty));
+  }
+  function startNew(){window.JourneyAudio?.resume();showDifficultySelect(difficulty=>{state=freshState(difficulty);state.log=[{title:'启程',text:`以「${getDifficulty().name} · ${getDifficulty().title}」之劫数闯入八十一难塔，誓要救回唐僧。`,type:'good'}];showIntro(()=>enterGame())})}
   function startDebug(){state=freshDebugState(1);window.JourneyAudio?.stop();enterGame();showDebugPanel()}
-  function continueGame(){state=load();if(!state){startNew();return}if(typeof state.hasMirror!=='boolean')state.hasMirror=false;state.artifacts=state.artifacts||{};state.skills=state.skills||{};state.flags={shards:0,revealed:false,shaRedeemed:false,lionCamelSeen:false,sixEarDefeated:false,...state.flags};state.visitedFloors=state.visitedFloors||Array.from({length:Math.max(1,state.floor)},(_,i)=>i+1);delete state.artifacts['demon-mirror'];delete state.debug;enterGame()}
+  function continueGame(){state=load();if(!state){startNew();return}if(typeof state.hasMirror!=='boolean')state.hasMirror=false;state.artifacts=state.artifacts||{};state.skills=state.skills||{};state.flags={shards:0,revealed:false,shaRedeemed:false,lionCamelSeen:false,sixEarDefeated:false,shardHintSeen:(state.flags?.shards||0)>0,...state.flags};if(!Array.isArray(state.flags.chaptersSeen))state.flags.chaptersSeen=chapters.map((_,i)=>i).filter(i=>i*9+1<=state.floor);if(!difficultyBook[state.difficulty])state.difficulty='normal';state.shopBuys=state.shopBuys||0;state.visitedFloors=state.visitedFloors||Array.from({length:Math.max(1,state.floor)},(_,i)=>i+1);delete state.artifacts['demon-mirror'];delete state.debug;enterGame()}
 
   function syncBgm(){
     const A=window.JourneyAudio;if(!A)return;A.setEnabled(audioOn);

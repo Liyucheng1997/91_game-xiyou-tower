@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#090d18" />
   <title>八十一难 · 西游魔塔</title>
   <link rel="preload" as="image" href="assets/journey-tower-keyart.png" />
-  <link rel="stylesheet" href="styles.css?v=2.1.2" />
+  <link rel="stylesheet" href="styles.css?v=2.2.0" />
 </head>
 <body>
   <main id="app">
@@ -15,7 +15,7 @@
       <div class="title-copy">
         <span class="eyebrow">像素策略冒险 · 81 层完整篇章</span>
         <h1><i>八十一难</i><b>西游魔塔</b></h1>
-        <p>踏碎凌霄路，救回取经人。每一次战斗都不可逆。</p>
+        <p>踏碎凌霄路，救回取经人。三档劫数，任君择一。</p>
         <div class="title-actions">
           <button id="newGameBtn" class="pixel-btn primary">开始闯塔</button>
           <button id="continueBtn" class="pixel-btn">继续前缘</button>
@@ -52,7 +52,7 @@
             <div class="portrait-glow"></div><span class="game-sprite portrait-sprite" style="--sprite:url('assets/sprites/wukong.png')"></span>
             <div class="level-badge">LV <b id="heroLevel">1</b></div>
           </div>
-          <div class="hero-name"><small>齐天大圣</small><strong>孙悟空</strong></div>
+          <div class="hero-name"><small>齐天大圣</small><strong>孙悟空</strong><span id="difficultyTag" class="difficulty-tag">中等 · 取经正道</span></div>
           <div class="cultivation"><span>修为 <b id="expText">0 / 25</b></span><div><i id="expBar"></i></div></div>
           <div class="stat-list">
             <div class="stat hp"><span>❤</span><label>气血</label><b id="hpStat">1000</b></div>
@@ -175,7 +175,7 @@
   </div>
 
   <div id="toast" class="toast" aria-live="assertive"></div>
-  <script src="audio.js?v=2.1.2"></script>
-  <script src="game.js?v=2.1.6"></script>
+  <script src="audio.js?v=2.2.0"></script>
+  <script src="game.js?v=2.2.0"></script>
 </body>
 </html>

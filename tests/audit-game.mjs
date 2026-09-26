@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { simulate, requirements, profiles } from './balance-sim.mjs';
 
 const source = fs.readFileSync(new URL('../game.js', import.meta.url), 'utf8');
 const css = fs.readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
@@ -22,7 +23,9 @@ const mentors = literal('mentors', 'adventures');
 const adventures = literal('adventures', 'eliteBosses');
 const eliteBosses = literal('eliteBosses', 'artifactBook');
 const artifactBook = literal('artifactBook', 'skillBook');
-const skillBook = literal('skillBook', '$');
+const skillBook = literal('skillBook', 'difficultyBook');
+const difficultyBook = literal('difficultyBook', '$');
+const sixEarBoss = Function(`return (${source.slice(source.indexOf('const sixEarBoss = ') + 19, source.indexOf('\n  const ui')).trim().replace(/;$/, '')})`)();
 const rng = Function(`${source.slice(source.indexOf('function rng'), source.indexOf('const keyOf')).trim()}; return rng`)();
 let state = { floor: 1, removed: {} };
 const keyOf = (floor, x, y) => `${floor}:${x}:${y}`;
@@ -30,18 +33,18 @@ const isRemoved = (x, y) => state.removed[keyOf(state.floor, x, y)];
 const doorName = key => ({ yellow: '黄', blue: '蓝', red: '红' })[key];
 const generatorSource = source.slice(source.indexOf('function generateFloor'), source.indexOf('\n\n  function render()'));
 const generateFloor = Function(
-  'SIZE', 'TOTAL_FLOORS', 'enemyBook', 'bosses', 'helpers', 'mentors', 'adventures', 'eliteBosses', 'rng', 'isRemoved', 'doorName',
+  'SIZE', 'TOTAL_FLOORS', 'enemyBook', 'bosses', 'helpers', 'mentors', 'adventures', 'eliteBosses', 'rng', 'isRemoved', 'doorName', 'applyDifficulty',
   `${generatorSource}; return generateFloor`,
-)(SIZE, TOTAL_FLOORS, enemyBook, bosses, helpers, mentors, adventures, eliteBosses, rng, isRemoved, doorName);
+)(SIZE, TOTAL_FLOORS, enemyBook, bosses, helpers, mentors, adventures, eliteBosses, rng, isRemoved, doorName, enemy => enemy);
 const floorTitleSource = source.slice(source.indexOf('function getFloorMeta'), source.indexOf('\n\n  function render()'));
 const floorTitleHelpers = Function(
   'chapters', 'bosses', 'eliteBosses', 'helpers', 'mentors', 'adventures', 'TOTAL_FLOORS', 'doorName',
   `${floorTitleSource}; return { getFloorTitle, getFloorMeta }`,
 )(chapters, bosses, eliteBosses, helpers, mentors, adventures, TOTAL_FLOORS, doorName);
 const { getFloorTitle, getFloorMeta } = floorTitleHelpers;
-const artifactState = { atk: 100, def: 30, hp: 1000, maxHp: 1000, artifacts: {}, skills: {}, companions: [] };
+const artifactState = { atk: 100, def: 30, hp: 1000, maxHp: 1000, artifacts: {}, skills: {}, companions: [], difficulty: 'normal' };
 const battleEffectSource = source.slice(source.indexOf('const artifactCount'), source.indexOf('\n  async function runBattle'));
-const battleHelpers = Function('state', `${battleEffectSource}; return { getBattleEffects, getTightFilletBacklash, getCompanionAid }`)(artifactState);
+const battleHelpers = Function('state', 'difficultyBook', 'sixEarBoss', `${battleEffectSource}; return { getBattleEffects, getTightFilletBacklash, getCompanionAid }`)(artifactState, difficultyBook, sixEarBoss);
 const { getBattleEffects, getTightFilletBacklash, getCompanionAid } = battleHelpers;
 
 function reachable(data, start, blockedEntities = new Set()) {
@@ -109,7 +112,13 @@ if (!source.includes('hasMirror:false')) failures.push('新游戏状态缺少照
 if (!source.includes("if(!state.hasMirror)")) failures.push('妖鉴没有受照妖镜状态控制');
 if (!source.includes("$('#battleEnemyStats').textContent=`攻 ${e.atk}　防 ${e.def}`")) failures.push('实战没有始终显示敌方攻防');
 if (!source.includes('function showBattleDeath')) failures.push('战败后缺少死亡结算');
-if (!source.includes("done.textContent='重走西行路'")) failures.push('死亡结算缺少重新开始入口');
+if (!source.includes('function restoreCheckpoint') || !source.includes('restoreCheckpoint(point)')) failures.push('死亡结算缺少按难度回溯的重来入口');
+for (const id of ['easy', 'normal', 'hard']) if (!difficultyBook[id]) failures.push(`缺少${id}难度配置`);
+if (!(difficultyBook.easy.enemy.dmg < difficultyBook.normal.enemy.dmg && difficultyBook.normal.enemy.dmg < difficultyBook.hard.enemy.dmg)) failures.push('三档难度的妖怪伤害没有逐级提高');
+if (!(difficultyBook.easy.enemy.hp < difficultyBook.normal.enemy.hp && difficultyBook.normal.enemy.hp < difficultyBook.hard.enemy.hp)) failures.push('三档难度的妖怪气血没有逐级提高');
+if (!source.includes('function showDifficultySelect')) failures.push('新游戏缺少难度选择');
+if (!source.includes('function reservedKeys')) failures.push('藏宝门没有为主路封门预留钥匙，可能卡关');
+if (!source.includes('const chapterStories') || !source.includes('function showChapterScene')) failures.push('缺少九域入场剧情');
 if (!source.includes('state.hasMirror&&projectedLoss>=state.hp')) failures.push('照妖镜没有在开战前评估必败战');
 if (!/<script[^>]+src="audio\.js/.test(html)) failures.push('index.html 没有加载程序化音频引擎 audio.js');
 if (!html.includes('window.JourneyAudio') && !audio.includes('window.JourneyAudio')) failures.push('音频引擎未暴露 JourneyAudio');
@@ -153,7 +162,8 @@ artifactState.skills = {'fiery-eyes':{id:'fiery-eyes'}};
 const fieryEyeEffects = getBattleEffects(effectEnemy);
 if (fieryEyeEffects.effectiveDef >= artifactEffects.effectiveDef) failures.push('火眼金睛没有提供额外破甲');
 artifactState.artifacts['tight-fillet'] = {count:1};
-if (getTightFilletBacklash(() => 0) !== 80 || getTightFilletBacklash(() => 1) !== 0) failures.push('紧箍反噬概率或伤害不正确');
+if (getTightFilletBacklash(200, () => 0) !== 100 || getTightFilletBacklash(200, () => 1) !== 0 || getTightFilletBacklash(0, () => 0) !== 0) failures.push('紧箍反噬概率或伤害不正确');
+if (getTightFilletBacklash(990, () => 0) !== 9) failures.push('中等难度下紧箍反噬仍可能致命');
 artifactState.companions = ['bajie','shaseng','bailong'];
 const companionRolls = [.49,.99];
 const companionAid = getCompanionAid(effectEnemy, () => companionRolls.shift());
@@ -305,64 +315,15 @@ if (new Set(floorTitles).size !== TOTAL_FLOORS) failures.push(`81 难存在重�
 if (vaults !== 26) failures.push(`藏宝室数量错误：${vaults}`);
 if (elites !== 3) failures.push(`前期远古劫主数量错误：${elites}`);
 
-// 数值曲线：收集可见成长物、清理普通敌人和主线 Boss，跳过可绕行远古劫主。
-const hero = { hp: 1000, maxHp: 1000, atk: 24, def: 10, level: 1, exp: 0 };
-const expToNext = level => 20 + level * 8;
-function gainExperience(amount) {
-  hero.exp += amount;
-  while (hero.exp >= expToNext(hero.level)) {
-    hero.exp -= expToNext(hero.level);
-    hero.level++;
-    const atk = 3 + Math.floor(hero.level / 5);
-    const def = 2 + Math.floor(hero.level / 7);
-    const hp = 80 + hero.level * 8;
-    hero.atk += atk;
-    hero.def += def;
-    hero.maxHp += hp;
-    hero.hp += hp;
-  }
-}
-
-for (let floor = 1; floor <= TOTAL_FLOORS; floor++) {
-  state.floor = floor;
-  const data = generateFloor(floor);
-  if (floor > 1) gainExperience(3 + Math.ceil(floor / 3));
-  for (const item of data.entities.filter(entity => entity.type === 'item')) {
-    const scale = 1 + Math.floor(floor / 12);
-    if (item.item === 'potion') {
-      hero.hp += 120 * scale;
-      hero.maxHp = Math.max(hero.maxHp, hero.hp);
-    } else if (item.item === 'gemAtk') hero.atk += 7 + Math.floor(floor / 18) * 2;
-    else if (item.item === 'gemDef') hero.def += 6 + Math.floor(floor / 18) * 2;
-  }
-  if (helpers[floor]) {
-    for (const [stat, value] of Object.entries(helpers[floor].reward)) {
-      if (stat === 'atk' || stat === 'def') hero[stat] += value;
-      if (stat === 'hp') {
-        hero.hp += value;
-        hero.maxHp = Math.max(hero.maxHp, hero.hp);
-      }
+// 数值曲线：三档难度各用最低要求的玩家模型跑完整 81 难（完整报告见 node tests/balance-sim.mjs report）。
+const curve = {};
+for (const difficulty of ['easy', 'normal', 'hard']) {
+  for (const profile of requirements[difficulty]) {
+    for (const seed of [1, 2, 3]) {
+      const run = simulate({ difficulty, profile, seed });
+      if (run.result !== 'win') failures.push(`数值曲线：${difficultyBook[difficulty].name}难度下${profiles[profile].label}在第 ${run.at} 难${run.result === 'dead' ? '败亡' : '卡关'}`);
+      else curve[difficulty] = Math.max(curve[difficulty] || 0, run.level);
     }
-  }
-  const enemies = data.entities.filter(entity => entity.type === 'enemy' && !entity.elite).sort((a, b) => Number(a.boss) - Number(b.boss));
-  for (const enemy of enemies) {
-    const hit = hero.atk - enemy.def;
-    if (hit <= 0) {
-      failures.push(`数值曲线在第 ${floor} 难无法破防：${enemy.name}`);
-      break;
-    }
-    const rounds = Math.ceil(enemy.hp / hit);
-    const loss = (rounds - 1) * Math.max(0, enemy.atk - hero.def);
-    if (loss >= hero.hp) {
-      failures.push(`数值曲线在第 ${floor} 难必败：${enemy.name}`);
-      break;
-    }
-    hero.hp -= loss;
-    if (enemy.boss) {
-      hero.atk += 4 + Math.floor(floor / 9) * 2;
-      hero.def += 3 + Math.floor(floor / 12);
-    }
-    gainExperience(enemy.boss ? 18 + floor * 2 : 5 + Math.ceil(floor / 4));
   }
 }
 
@@ -371,4 +332,4 @@ if (failures.length) {
   process.exit(1);
 }
 if (process.env.SHOW_FLOOR_TITLES === '1') floorTitles.forEach((title, index) => console.log(`${String(index + 1).padStart(2, '0')} · ${title}`));
-console.log(`81 层审计通过：${vaults} 座藏宝室、${elites} 位可绕行远古劫主；内墙 ${density.minWalls}–${density.maxWalls} 格，怪物 ${density.minEnemies}–${density.maxEnemies} 只，主路线 ${density.minRoute}–${density.maxRoute} 格；数值曲线通关等级 LV${hero.level}。`);
+console.log(`81 层审计通过：${vaults} 座藏宝室、${elites} 位可绕行远古劫主；内墙 ${density.minWalls}–${density.maxWalls} 格，怪物 ${density.minEnemies}–${density.maxEnemies} 只，主路线 ${density.minRoute}–${density.maxRoute} 格；三档难度通关等级 简单 LV${curve.easy} / 中等 LV${curve.normal} / 困难 LV${curve.hard}。`);
