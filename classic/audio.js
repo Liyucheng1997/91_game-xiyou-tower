@@ -13,7 +13,7 @@ window.JourneyAudio = (() => {
   let current = null;        // 当前主题 key
   let theme = null;
   let musicTarget = 0.2, ducked = 1;
-  const BATTLE_HIT_SRC = 'assets/audio/Sword%20Hit%201%20-%20QuickSounds.com.mp3';
+  const BATTLE_HIT_SRC = '../assets/audio/Sword%20Hit%201%20-%20QuickSounds.com.mp3';
   const battleHitPool = [];
   let battleHitIndex = 0;
   const LOOKAHEAD = 0.12, INTERVAL = 25;

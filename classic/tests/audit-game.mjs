@@ -146,7 +146,7 @@ if (!source.includes('选择后立即获得永久奖励') || !source.includes('�
 if (Object.keys(artifactBook).length < 17) failures.push(`法宝技能数量不足：${Object.keys(artifactBook).length}`);
 if (!artifactBook['tight-fillet'] || artifactBook['tight-fillet'].atk < 25) failures.push('紧箍没有提供足够的攻击收益');
 if (!skillBook['somersault-cloud'] || !skillBook['fiery-eyes'] || !skillBook['rescue-hair']) failures.push('大圣三项专属神通不完整');
-for (const asset of ['assets/npcs/bodhi.png','assets/npcs/guanyin.png','assets/items/somersault-cloud.png','assets/items/fiery-eyes.png','assets/items/rescue-hair.png','assets/items/tight-fillet.png']) if (!fs.existsSync(new URL(`../${asset}`, import.meta.url))) failures.push(`缺少新剧情素材：${asset}`);
+for (const asset of ['../assets/npcs/bodhi.png','../assets/npcs/guanyin.png','../assets/items/somersault-cloud.png','../assets/items/fiery-eyes.png','../assets/items/rescue-hair.png','../assets/items/tight-fillet.png']) if (!fs.existsSync(new URL(`../${asset}`, import.meta.url))) failures.push(`缺少新剧情素材：${asset}`);
 if (artifactBook['three-point-blade'].atk < 15 || artifactBook['nine-tooth-rake'].atk < 18) failures.push('攻击法宝基础属性仍然过低');
 if (artifactBook.kasaya.def < 15 || artifactBook['dragon-shield'].def < 14) failures.push('防御法宝基础属性仍然过低');
 if (!/\.battle-scene\.artifact-skill/.test(css) || !/\.battle-log-line\.artifact/.test(css)) failures.push('法宝技能缺少战斗特效');
@@ -180,7 +180,7 @@ for (let r = 0; r < 9; r++) if (!new RegExp(`r${r}:\\s*T\\(`).test(audio)) failu
 if (!/title:\s*T\(/.test(audio)) failures.push('音频引擎缺少标题界面主题');
 for (const api of ['setRegion', 'playTitle', 'setEnabled', 'duck', 'sfx', 'resume', 'stop']) if (!new RegExp(`function ${api}\\b`).test(audio)) failures.push(`音频引擎缺少 ${api} 接口`);
 for (const fx of ['battle', 'reward', 'levelup', 'relic', 'heal', 'bossIntro', 'bossWin', 'backlash', 'rescue', 'reveal', 'win', 'death']) if (!new RegExp(`case '${fx}'`).test(audio)) failures.push(`音效缺少 ${fx} 分支`);
-if (!audio.includes('Sword%20Hit%201%20-%20QuickSounds.com.mp3') || !fs.existsSync(new URL('../assets/audio/Sword Hit 1 - QuickSounds.com.mp3', import.meta.url))) failures.push('金箍棒没有使用指定的金属打击采样');
+if (!audio.includes('Sword%20Hit%201%20-%20QuickSounds.com.mp3') || !fs.existsSync(new URL('../../assets/audio/Sword Hit 1 - QuickSounds.com.mp3', import.meta.url))) failures.push('金箍棒没有使用指定的金属打击采样');
 if (!source.includes("window.JourneyAudio?.setRegion(Math.floor((state.floor-1)/9))")) failures.push('游戏没有按域切换 BGM');
 if (!source.includes("window.JourneyAudio?.duck(true)")) failures.push('战斗时没有压低背景音乐');
 if (!source.includes("sound(e.boss?'bossWin':'reward')")) failures.push('胜利结算缺少奖励音效');

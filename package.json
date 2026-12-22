@@ -1,0 +1,21 @@
+{
+  "name": "journey-tower",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "八十一难 · 倒悬塔",
+  "scripts": {
+    "assets": "python tools/pack-assets.py",
+    "fonts": "python tools/pack-fonts.py",
+    "floors": "node tools/bake-floors.mjs",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --watch",
+    "test": "node tests/run.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "esbuild": "^0.25.12",
+    "lxgw-wenkai-webfont": "^1.7.0",
+    "three": "^0.180.0"
+  }
+}

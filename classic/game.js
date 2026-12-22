@@ -137,8 +137,8 @@
   };
 
   const $ = s => document.querySelector(s);
-  const npcArt = id => `assets/npcs/${id}.png`;
-  const itemArt = id => `assets/items/${id}.png`;
+  const npcArt = id => `../assets/npcs/${id}.png`;
+  const itemArt = id => `../assets/items/${id}.png`;
   const itemAsset = e => ({yellow:'key-yellow',blue:'key-blue',red:'key-red',potion:'peach'}[e.item]||e.art);
   // 九域入场过场：串起上一域的余波与下一域的心魔母题（十牛图驯心猿）。revealed 版本在太白点破真相后使用。
   const chapterStories = [
@@ -357,7 +357,7 @@
 
   function renderEntity(e){
     const n=document.createElement('span');n.className=`entity ${e.type}`;n.dataset.type=e.type;
-    if(e.type==='enemy'){n.classList.add('game-sprite');if(e.elite)n.classList.add('elite-boss');if(e.boss&&!e.elite)n.classList.add('boss-unit');if(e.bossGuard||e.prisonerGuard)n.classList.add('boss-guard');if(e.mirrorGuardian)n.classList.add('mirror-guardian');n.style.setProperty('--sprite',`url("assets/sprites/${e.sprite}.png")`);n.title=state.hasMirror?`${e.name} HP${e.hp} 攻${e.atk} 防${e.def}`:e.name;n.setAttribute('aria-label',n.title)}
+    if(e.type==='enemy'){n.classList.add('game-sprite');if(e.elite)n.classList.add('elite-boss');if(e.boss&&!e.elite)n.classList.add('boss-unit');if(e.bossGuard||e.prisonerGuard)n.classList.add('boss-guard');if(e.mirrorGuardian)n.classList.add('mirror-guardian');n.style.setProperty('--sprite',`url("../assets/sprites/${e.sprite}.png")`);n.title=state.hasMirror?`${e.name} HP${e.hp} 攻${e.atk} 防${e.def}`:e.name;n.setAttribute('aria-label',n.title)}
     if(e.type==='item'){
       n.classList.add(`item-${e.item}`,'ui-art','item-art');n.title=e.name;if(e.vaultKey)n.dataset.vaultKey='true';
       n.style.setProperty('--ui-art',`url("${itemArt(itemAsset(e))}")`);n.setAttribute('aria-label',e.name);
@@ -370,7 +370,7 @@
     if(e.type==='adventure'){n.textContent='✦';n.title='未知奇遇'}
     return n;
   }
-  function renderPlayer(){const n=document.createElement('span');n.className='entity player game-sprite';n.style.setProperty('--sprite','url("assets/sprites/wukong.png")');n.title='孙悟空';return n}
+  function renderPlayer(){const n=document.createElement('span');n.className='entity player game-sprite';n.style.setProperty('--sprite','url("../assets/sprites/wukong.png")');n.title='孙悟空';return n}
 
   function move(dx,dy){
     if(!state||state.won||busy||!ui.modal.classList.contains('hidden'))return;
@@ -611,7 +611,7 @@
   function openBattleScene(e){
     $('#battleScene').className=`battle-scene${e.hiddenBoss?' hidden-boss':''}`;$('#battleKicker').textContent=e.hiddenBoss?'真心魔 · 二心之战':`第 ${state.floor} 难 · 遭遇战`;
     $('#battleEnemyName').textContent=e.name;$('#battleEnemyType').textContent=e.hiddenBoss?'另一个齐天大圣':e.elite?'远古劫主 · 可绕行':e.boss?'本层劫主':e.mirrorGuardian?'照妖镜守护者':e.prisonerGuard?'护经守卫':e.bossGuard?'劫主亲卫':e.vaultGuard?'藏宝室守卫':'拦路妖怪';
-    $('#battleEnemySprite').style.setProperty('--sprite',`url("assets/sprites/${e.sprite}.png")`);
+    $('#battleEnemySprite').style.setProperty('--sprite',`url("../assets/sprites/${e.sprite}.png")`);
     $('#battleHeroStats').textContent=`攻 ${state.atk}　防 ${state.def}`;$('#battleEnemyStats').textContent=`攻 ${e.atk}　防 ${e.def}`;
     $('#battleHeroMax').textContent=state.maxHp;$('#battleEnemyMax').textContent=e.hp;updateBattleHp('Hero',state.hp,state.maxHp);updateBattleHp('Enemy',e.hp,e.hp);
     $('#battleLog').innerHTML=e.intro?`<div class="battle-log-line enemy"><b>${e.name}</b><span>${e.intro}</span></div>`:'<div class="battle-log-line"><b>交锋</b><span>悟空与妖怪狭路相逢。</span></div>';
@@ -701,8 +701,8 @@
   }
 
   function showStoryScene({art,npc,sprite,eyebrow,title,body,button='继续',page='',onDone}){
-    const banner=art?`<div class="scene-art"><img src="assets/${art}" alt="" /></div>`:'';
-    const face=npc?`<span class="story-npc" style="--story-npc:url('${npcArt(npc)}')"></span>`:sprite?`<span class="game-sprite story-fallen" style="--sprite:url('assets/sprites/${sprite}.png')"></span>`:'';
+    const banner=art?`<div class="scene-art"><img src="../assets/${art}" alt="" /></div>`:'';
+    const face=npc?`<span class="story-npc" style="--story-npc:url('${npcArt(npc)}')"></span>`:sprite?`<span class="game-sprite story-fallen" style="--sprite:url('../assets/sprites/${sprite}.png')"></span>`:'';
     showModal(`<div class="story-scene">${banner}${face}<small>${eyebrow||''}</small><h2>${title}</h2><p>${body}</p>${page?`<div class="scene-page">${page}</div>`:''}<button class="pixel-btn primary" data-scene-done>${button}</button></div>`);
     ui.modalContent.querySelector('[data-scene-done]').onclick=()=>(onDone||closeModal)();
   }
@@ -764,8 +764,8 @@
 
   function showBestiary(){
     const enemies=generateFloor(state.floor).entities.filter(e=>e.type==='enemy');
-    if(!state.hasMirror){const rows=enemies.length?enemies.map(e=>`<div class="monster-row obscured"><span class="mini-enemy game-sprite" style="--sprite:url('assets/sprites/${e.sprite}.png')"></span><div><b>${e.name}</b><small>${e.elite?'远古劫主':e.boss?'本层劫主':e.mirrorGuardian?'照妖镜守护者':e.bossGuard?'劫主亲卫':e.vaultGuard?'藏宝室守卫':'拦路妖怪'}</small></div><span class="mirror-unknown">妖气遮蔽</span></div>`).join(''):'<p>本层妖气已清。</p>';showModal(`<h2>本层妖鉴</h2><div class="mirror-lock"><span class="ui-art item-art" style="--ui-art:url('${itemArt('demon-mirror')}')"></span><p>尚未取得照妖镜，只能辨认妖怪名号。照妖镜由第三难支路中的镇镜熊罴守护。</p></div>${rows}`);return}
-    const rows=enemies.length?enemies.map(e=>{const effects=getBattleEffects(e),hit=effects.heroHit,rounds=hit>0?Math.ceil(Math.max(1,e.hp-effects.openingDamage)/hit):Infinity,loss=hit>0?Math.max(0,(rounds-1)*effects.enemyHit):Infinity,status=!Number.isFinite(loss)?'不可破防':loss>=state.hp?'必败':`可胜 · 损伤 ${loss}`;return `<div class="monster-row"><span class="mini-enemy game-sprite" style="--sprite:url('assets/sprites/${e.sprite}.png')"></span><div><b>${e.name}</b><small>${e.elite?'远古劫主 · 可绕行':e.boss?'本层劫主':e.mirrorGuardian?'照妖镜守护者':e.bossGuard?'劫主亲卫':e.vaultGuard?'藏宝室守卫':'拦路妖怪'}</small></div><span><small>气血</small>${e.hp}</span><span><small>攻/防</small>${e.atk}/${e.def}</span><span><small>功德</small>${e.coin}</span><span class="loss"><small>照妖镜判定</small>${status}</span></div>`}).join(''):'<p>本层妖气已清。</p>';
+    if(!state.hasMirror){const rows=enemies.length?enemies.map(e=>`<div class="monster-row obscured"><span class="mini-enemy game-sprite" style="--sprite:url('../assets/sprites/${e.sprite}.png')"></span><div><b>${e.name}</b><small>${e.elite?'远古劫主':e.boss?'本层劫主':e.mirrorGuardian?'照妖镜守护者':e.bossGuard?'劫主亲卫':e.vaultGuard?'藏宝室守卫':'拦路妖怪'}</small></div><span class="mirror-unknown">妖气遮蔽</span></div>`).join(''):'<p>本层妖气已清。</p>';showModal(`<h2>本层妖鉴</h2><div class="mirror-lock"><span class="ui-art item-art" style="--ui-art:url('${itemArt('demon-mirror')}')"></span><p>尚未取得照妖镜，只能辨认妖怪名号。照妖镜由第三难支路中的镇镜熊罴守护。</p></div>${rows}`);return}
+    const rows=enemies.length?enemies.map(e=>{const effects=getBattleEffects(e),hit=effects.heroHit,rounds=hit>0?Math.ceil(Math.max(1,e.hp-effects.openingDamage)/hit):Infinity,loss=hit>0?Math.max(0,(rounds-1)*effects.enemyHit):Infinity,status=!Number.isFinite(loss)?'不可破防':loss>=state.hp?'必败':`可胜 · 损伤 ${loss}`;return `<div class="monster-row"><span class="mini-enemy game-sprite" style="--sprite:url('../assets/sprites/${e.sprite}.png')"></span><div><b>${e.name}</b><small>${e.elite?'远古劫主 · 可绕行':e.boss?'本层劫主':e.mirrorGuardian?'照妖镜守护者':e.bossGuard?'劫主亲卫':e.vaultGuard?'藏宝室守卫':'拦路妖怪'}</small></div><span><small>气血</small>${e.hp}</span><span><small>攻/防</small>${e.atk}/${e.def}</span><span><small>功德</small>${e.coin}</span><span class="loss"><small>照妖镜判定</small>${status}</span></div>`}).join(''):'<p>本层妖气已清。</p>';
     showModal(`<h2>本层妖鉴</h2><div class="mirror-lock acquired"><span class="ui-art item-art" style="--ui-art:url('${itemArt('demon-mirror')}')"></span><p><b>照妖镜已开启</b><br>下列胜负与损伤均已计入当前属性和法宝效果${artifactCount('tight-fillet')?'；紧箍反噬属于天机变数，不计入预估':''}。</p></div><p>你先出手；敌人每轮反击，最后一击后不会反击。</p>${rows}`);
   }
 
